@@ -65,7 +65,10 @@ ollama pull bge-m3
 - **Lexical BM25:** Gold Evidence Hit@3 `0.9618` · Hit@1 `0.8669` · MRR@5 `0.9152` · P50 `4.54 ms`
 - **Qdrant Dense (`bge-m3`):** Gold Evidence Hit@3 `0.9473` · Hit@1 `0.8959` · MRR@5 `0.9230` · P50 `179.44 ms`
 - **Hybrid RRF (`k=60`):** Gold Evidence Hit@3 **`0.9684`** · Hit@1 **`0.9051`** · MRR@5 **`0.9371`** · P50 `186.29 ms`
-- **LangGraph End-to-End (`typhoon25-4b-chatml`):** Citation Validity `1.0000` (34/34) · Unanswerable Abstention Accuracy **`1.0000`** (25/25) · Answer Coverage `0.6800` (34/50, 4B grader conservative)
+- **LangGraph End-to-End (50 Test + 25 Unanswerable Probes):**
+  - `typhoon25-4b-chatml` (v1 strict): Citation Validity `1.0000` (34/34) · Unanswerable Abstention **`1.0000`** (25/25) · Answer Coverage `0.6800` (34/50)
+  - `typhoon25-4b-chatml` (v2 calibrated): Citation Validity `1.0000` (46/46) · Unanswerable Abstention `0.8400` (21/25) · Answer Coverage **`0.9200`** (46/50) · P50 `3,236 ms`
+  - `scb10x/typhoon2.1-gemma3-12b:latest` (v2 calibrated): Citation Validity `1.0000` (50/50) · Unanswerable Abstention `0.8000` (20/25) · Answer Coverage **`1.0000`** (50/50) · P50 `6,241 ms`
 
 ## ข้อจำกัดของ v1
 - ขอบเขตบทความ v1 ครอบคลุมเฉพาะ **1,904 ย่อหน้าคัดสรรจาก iApp Thai Wikipedia QA** (ไม่ใช่คลังวิกิพีเดียไทยทั้งเว็บ) โดยโครงสร้าง ingestion พร้อมรองรับการเติมบทความชุดใหญ่ขึ้นในรอบถัดไป

@@ -1,0 +1,1215 @@
+{
+  "summary": {
+    "llm_model": "scb10x/typhoon2.1-gemma3-12b:latest",
+    "embedding_model": "bge-m3",
+    "answerable_sample": {
+      "total": 50,
+      "answered_count": 50,
+      "false_abstention_count": 0,
+      "answer_coverage_rate": 1.0,
+      "citation_validity_among_answered": 1.0,
+      "first_pass_passage_hit_at_3": 1.0,
+      "post_rewrite_passage_hit_at_3": 1.0,
+      "rewrite_trigger_rate": 0.0,
+      "rewrite_recovery_count": 0,
+      "latency_p50_ms": 6241.15,
+      "latency_p95_ms": 8009.63
+    },
+    "unanswerable_probes": {
+      "total": 25,
+      "abstained_count": 20,
+      "abstention_accuracy": 0.8,
+      "latency_p50_ms": 6257.07
+    }
+  },
+  "answerable_records": [
+    {
+      "question_id": "05Vid2v4a9EZBdOZpdVD_000",
+      "question": "สราวุธ มาตรทอง เกิดวันที่เท่าไร",
+      "gold_title": "สราวุธ มาตรทอง",
+      "gold_answer": "2 ตุลาคม พ.ศ. 2519",
+      "answer": "สราวุธ มาตรทอง เกิดเมื่อวันที่ 2 ตุลาคม พ.ศ. 2519 [pass_bc22543069dc__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_bc22543069dc__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 11397.37
+    },
+    {
+      "question_id": "2RUVYxQkvF7hZyl8uYhB_006",
+      "question": "มาสด้า อเซลา รุ่นที่ 1มีการประกอบกี่ประเทศ",
+      "gold_title": "มาสด้า อเซลา",
+      "gold_answer": "7 ประเทศ",
+      "answer": "มาสด้า อเซลา รุ่นที่ 1 มีการประกอบในประเทศเพียง 7 ประเทศ ได้แก่ ญี่ปุ่น, จีน, ไต้หวัน, ฟิลิปปินส์, โคลัมเบีย, อเมริกาใต้ และซิมบับเว [pass_4972c6da6a52__c001]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_4972c6da6a52__c001"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 7614.92
+    },
+    {
+      "question_id": "2VHqqKTaV5yDpA4ms5aL_000",
+      "question": "เอริก ดับเบิลยู. ไวส์สไตน์เกิดเมื่อใด",
+      "gold_title": "เอริก ดับเบิลยู. ไวส์สไตน์",
+      "gold_answer": "18 มีนาคม พ.ศ. 2512 ",
+      "answer": "เอริก ดับเบิลยู. ไวส์สไตน์ เกิดเมื่อวันที่ 18 มีนาคม พ.ศ. 2512 ใน บลูมิงตัน รัฐอินดีแอนา [pass_09c05f01e8cd__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_09c05f01e8cd__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6381.49
+    },
+    {
+      "question_id": "2VHqqKTaV5yDpA4ms5aL_003",
+      "question": "ผลงานของเอริก ดับเบิลยู. ไวส์สไตน์คืออะไร",
+      "gold_title": "เอริก ดับเบิลยู. ไวส์สไตน์",
+      "gold_answer": "สร้างและดูแลแมทเวิลด์และไซนส์เวิลด์",
+      "answer": "เอริก ดับเบิลยู. ไวส์สไตน์เป็นนักเขียนสารานุกรม มีผลงานสร้างและดูแลแมทเวิลด์และไซนส์เวิลด์ (Eric Weisstein's World of Science หรือ ScienceWorld) [pass_09c05f01e8cd__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_09c05f01e8cd__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6982.21
+    },
+    {
+      "question_id": "2Wszp9igirnFGQk5wVzf_000",
+      "question": "วัดเศวตฉัตรวรวิหารบรูณะครั้งใหญ่โดยใคร",
+      "gold_title": "วัดเศวตฉัตรวรวิหาร",
+      "gold_answer": "พระเจ้าบรมวงศ์เธอ กรมหมื่นสุรินทรรักษ์",
+      "answer": "วัดเศวตฉัตรวรวิหารได้รับการบูรณะครั้งใหญ่โดยพระเจ้าบรมวงศ์เธอ กรมหมื่นสุรินทรรักษ์ [pass_3a0ae4575af5__c000] และต่อมาได้รับการปฏิสังขรณ์โดยพระบาทสมเด็จพระนั่งเกล้าเจ้าอยู่หัว และพระบาทสมเด็จพระจอมเกล้าเจ้าอยู่หัว [pass_3a0ae4575af5__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_3a0ae4575af5__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 7786.47
+    },
+    {
+      "question_id": "3GYheD2ZR0eTU9HcBBw8_004",
+      "question": "กองพลนี้ได้แสดงให้เห็นเป็นครั้งแรกในการออกปฏิบัติเมื่อวันที่เท่าไร",
+      "gold_title": "กองพลยานเกราะเอ็สเอ็สที่ 12 \"ยุวชนฮิตเลอร์\"",
+      "gold_answer": "7 มิถุนายน ค.ศ. 1944",
+      "answer": "กองพลนี้ได้แสดงให้เห็นเป็นครั้งแรกในการออกปฏิบัติเมื่อวันที่ 7 มิถุนายน ค.ศ. 1944 [pass_60227a3c2373__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_60227a3c2373__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5894.64
+    },
+    {
+      "question_id": "5OWnUWfFBIY3BnZQV4Zf_002",
+      "question": "จังหวัดเฟลโฟลันด์ ก่อตั้งเป็นจังหวัดเมื่อวันที่เท่าไร",
+      "gold_title": "จังหวัดเฟลโฟลันด์",
+      "gold_answer": "1 มกราคม ค.ศ. 1986",
+      "answer": "จังหวัดเฟลโฟลันด์ ก่อตั้งเป็นจังหวัดเมื่อวันที่ 1 มกราคม ค.ศ. 1986 [pass_7bc1a4450992__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_7bc1a4450992__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5770.86
+    },
+    {
+      "question_id": "5PMTg8MduxwmLDPXzI2u_003",
+      "question": "ชาวอินโดนีเซียเชื้อสายจีน  นิยมเรียกนาซีจัมปูร์ว่าอะไร",
+      "gold_title": "นาซีจัมปูร์",
+      "gold_answer": "นาซีจัมปูร์ตียงโฮอา หรือนาซีจัมปูร์แบบจีน ",
+      "answer": "ชาวอินโดนีเซียเชื้อสายจีนนิยมเรียกว่านาซีจัมปูร์ตียงโฮอา หรือนาซีจัมปูร์แบบจีน [pass_cc49caf3bb40__c001]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_cc49caf3bb40__c001"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6180.78
+    },
+    {
+      "question_id": "5gccHR69JfhQRicXh4Rv_000",
+      "question": "หอพลังความร้อนจากดวงอาทิตย์คืออะไร",
+      "gold_title": "หอพลังความร้อนจากดวงอาทิตย์",
+      "gold_answer": "โรงผลิตไฟฟ้าจากพลังงานความร้อนแสงอาทิตย์",
+      "answer": "หอพลังความร้อนจากดวงอาทิตย์ คือโรงผลิตไฟฟ้าจากพลังงานความร้อนแสงอาทิตย์ที่มีลักษณะเป็นหอคอยสูง รับความร้อนที่เป็นรังสีจากดวงอาทิตย์จากกระจกเรียบจำนวนมากที่สามารถปรับเข้าหาดวงอาทิตย์เสมอ [pass_e1f2aac1c3e4__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_e1f2aac1c3e4__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6787.51
+    },
+    {
+      "question_id": "68qRgEKyvHcgMr2FMlft_001",
+      "question": "กาปรี อยู่อ่าวอะไร",
+      "gold_title": "กาปรี",
+      "gold_answer": "อ่าวเนเปิลส์",
+      "answer": "กาปรีอยู่ในอ่าวเนเปิลส์ [pass_064b68f5e75c__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_064b68f5e75c__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5688.0
+    },
+    {
+      "question_id": "69CnhQNrp5KxUU37kPtK_002",
+      "question": "เวิลด์ไวด์เว็บคืออะไร",
+      "gold_title": "เวิลด์ไวด์เว็บ",
+      "gold_answer": "พื้นที่ที่เก็บข้อมูลข่าวสารที่เชื่อมต่อกันทางอินเทอร์เน็ต",
+      "answer": "เวิลด์ไวด์เว็บ (อังกฤษ: World Wide Web, WWW, W3; หรือที่เรียกกันสั้น ๆ ว่า เว็บ) คือพื้นที่ที่เก็บข้อมูลข่าวสารที่เชื่อมต่อกันทางอินเทอร์เน็ต โดยการกำหนดยูอาร์แอล [pass_eea1641b3437__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_eea1641b3437__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6431.9
+    },
+    {
+      "question_id": "6gMjp5vvAt3IBf5yDkd6_001",
+      "question": "เจ้าของสโมสรฟุตบอลอุลซันฮุนไดคือใคร",
+      "gold_title": "สโมสรฟุตบอลอุลซันฮุนได",
+      "gold_answer": "บริษัทอุตสาหกรรมหนักฮุนได",
+      "answer": "เจ้าของสโมสรฟุตบอลอุลซันฮุนไดคือบริษัทอุตสาหกรรมหนักฮุนได [pass_dc9a7fd5c788__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_dc9a7fd5c788__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6007.7
+    },
+    {
+      "question_id": "9DCi0fDr4ysuDTvVa1ah_000",
+      "question": "สะพานขึงข้ามแม่น้ำแดง ตั้งอยู่ที่ฮานอยมีชื่อเรียกว่าสะพานอะไร",
+      "gold_title": "สะพานเหญิตเติน",
+      "gold_answer": "สะพานเหญิตเติน",
+      "answer": "สะพานขึงข้ามแม่น้ำแดงที่ฮานอยมีชื่อเรียกว่า สะพานเหญิตเติน [pass_b4a1952236d6__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_b4a1952236d6__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6818.06
+    },
+    {
+      "question_id": "9DCi0fDr4ysuDTvVa1ah_019",
+      "question": "สะพานมิตรภาพเวียดนาม–ญี่ปุ่น ถูกออกแบบและสร้างให้เป็นสัญลักษณ์ใหม่ของเมืองใดในประเทศเวียดนาม",
+      "gold_title": "สะพานเหญิตเติน",
+      "gold_answer": "ฮานอย",
+      "answer": "สะพานมิตรภาพเวียดนาม–ญี่ปุ่น ถูกออกแบบและสร้างให้เป็นสัญลักษณ์ใหม่ของฮานอย [pass_b4a1952236d6__c001]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_b4a1952236d6__c001"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 7887.15
+    },
+    {
+      "question_id": "AIexRmoMr7tQTk7JRtgJ_003",
+      "question": "ระหว่างทางผ่านเขตปกครองอะไร",
+      "gold_title": "ถนนพญาไท",
+      "gold_answer": "แขวงวังใหม่กับแขวงปทุมวัน",
+      "answer": "ถนนพญาไทเป็นเส้นแบ่งเขตการปกครองระหว่างแขวงวังใหม่กับแขวงปทุมวัน [pass_102804f7095c__c000] และเป็นเส้นแบ่งเขตการปกครองระหว่างแขวงทุ่งพญาไทและแขวงถนนพญาไท [pass_102804f7095c__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_102804f7095c__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 7274.35
+    },
+    {
+      "question_id": "EjLMXJjwQocfxni3yLHv_004",
+      "question": "สุภรภ์เพ็ญ หลวงเทพนิมิต สมรสกับใคร",
+      "gold_title": "สุภรภ์เพ็ญ หลวงเทพนิมิต",
+      "gold_answer": "พันเอก ศิรช์ณรงค์ หลวงเทพนิมิต",
+      "answer": "ท่านผู้หญิงสุภรภ์เพ็ญ หลวงเทพนิมิต สมรสกับพันเอก ศิรช์ณรงค์ หลวงเทพนิมิต [pass_6c87938d7f6e__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_6c87938d7f6e__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6629.44
+    },
+    {
+      "question_id": "FtByU32GFoHE4wq9OHQ3_000",
+      "question": "พระเจ้าอันจัง เป็นจักรพรรดิองที่เท่าไร",
+      "gold_title": "พระเจ้าอันจัง",
+      "gold_answer": "22",
+      "answer": "พระเจ้าอันจังเป็นจักรพรรดิองค์ที่ 22 แห่งอาณาจักรโกคูรยอ [pass_d339090216f1__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_d339090216f1__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6606.21
+    },
+    {
+      "question_id": "FtByU32GFoHE4wq9OHQ3_003",
+      "question": "พระเจ้าอันจัง ครองราชช่วงไหน",
+      "gold_title": "พระเจ้าอันจัง",
+      "gold_answer": "ค.ศ. 519–ค.ศ. 531",
+      "answer": "พระเจ้าอันจังครองราชย์ระหว่าง ค.ศ. 519–ค.ศ. 531 [pass_d339090216f1__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_d339090216f1__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 17815.12
+    },
+    {
+      "question_id": "G4z2ujt0QBnBawySv5bO_000",
+      "question": "สโลแกนนหลักของไทยแอร์เอเชียตืออะไร",
+      "gold_title": "ไทยแอร์เอเชีย",
+      "gold_answer": "ใคร ใคร...ก็บินได้ (Now Everyone Can Fly)",
+      "answer": "สโลแกนหลักของไทยแอร์เอเชียคือ ใคร ใคร...ก็บินได้ [pass_318414e0acce__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_318414e0acce__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5333.54
+    },
+    {
+      "question_id": "GF5AnGYX6eHbzyX8Fjey_003",
+      "question": "เซ็นทรัลพัฒนา ปัจจุบันดูแลโครงการอสังหาริมทรัพย์อยู่ทั้งหมดกี่แห่ง",
+      "gold_title": "เซ็นทรัลพัฒนา",
+      "gold_answer": "30 แห่ง",
+      "answer": "ปัจจุบันดูแลโครงการอสังหาริมทรัพย์อยู่ทั้งหมด 30 แห่ง [pass_3998bab5a22b__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_3998bab5a22b__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5570.37
+    },
+    {
+      "question_id": "GpA8cQoTE0FRSVMIfwmx_003",
+      "question": "อำเภอดอยหล่อ ทิศเหนือติดกับอำเภออะไร",
+      "gold_title": "อำเภอดอยหล่อ",
+      "gold_answer": "อำเภอแม่วาง",
+      "answer": "อำเภอดอยหล่อทิศเหนือติดกับอำเภอแม่วาง [pass_5b09e5be5e23__c001]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_5b09e5be5e23__c001"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5467.15
+    },
+    {
+      "question_id": "HK73r5h5HoaRPXVq4RPA_004",
+      "question": "วิชาอะไรจัดเป็นวิชาที่สำคัญของชีววิทยาและทางการแพทย์",
+      "gold_title": "มิญชวิทยา",
+      "gold_answer": "Histology",
+      "answer": "วิชา Histology จัดเป็นวิชาที่สำคัญของชีววิทยาและทางการแพทย์ [pass_97b2d76676bd__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_97b2d76676bd__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5523.52
+    },
+    {
+      "question_id": "IvqoTvRtK6NpRL8UIEw5_000",
+      "question": "ปลาดุกมูนมีชื่อเรียกทางวิทยาศาสตร์ว่าอย่างไร",
+      "gold_title": "ปลาดุกมูน",
+      "gold_answer": "ชื่อวิทยาศาสตร์ว่า Bagrichthys obscurus",
+      "answer": "ปลาดุกมูนมีชื่อวิทยาศาสตร์ว่า Bagrichthys obscurus [pass_2033fed6cd43__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_2033fed6cd43__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5413.16
+    },
+    {
+      "question_id": "JvJ0LOJOvXiMMyouEyQR_002",
+      "question": "น้องฟาน เป็นผลงานการออกแบบจากใคร",
+      "gold_title": "น้องฟาน",
+      "gold_answer": "ถิง จู",
+      "answer": "ผู้ที่ถูกรับเลือกผลงานในการประกวดออกแบบน้องฟานคือถิง จู (Ting Chu) [pass_db78829dd5f4__c001]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_db78829dd5f4__c001"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5782.67
+    },
+    {
+      "question_id": "Khk0jiSWQG3NDYIRa2Qu_000",
+      "question": "โดนต์เซย์ยูเลิฟมี เป็นซิงเกิลเปิดตัวของวงอะไร",
+      "gold_title": "โดนต์เซย์ยูเลิฟมี",
+      "gold_answer": "วงเอ็มทูเอ็ม",
+      "answer": "โดนต์เซย์ยูเลิฟมี เป็นซิงเกิลเปิดตัวของวงเอ็มทูเอ็ม ดูโอแนวป็อปจากนอร์เวย์ [pass_61d4dc538814__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_61d4dc538814__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6592.68
+    },
+    {
+      "question_id": "RXlvvZIcAEcnl6aoo9kb_001",
+      "question": "เซลล์ มาจากภาษาละตินคือคำใด",
+      "gold_title": "เซลล์ (ชีววิทยา)",
+      "gold_answer": "cella",
+      "answer": "คำว่า เซลล์ มาจากภาษาละตินที่ว่า cella ซึ่งมีความหมายว่า ห้องเล็ก ๆ [pass_95d479910c87__c001]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_95d479910c87__c001"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6116.78
+    },
+    {
+      "question_id": "RvZ9xGpyI3Ra4oGbL0X7_001",
+      "question": "ระหว่างโคโจซ็อนและโชซ็อนโบราณอาณาจักรใดถือเป็นอาณาจักรแรกของเกาหลี",
+      "gold_title": "อาณาจักรโชซ็อนโบราณ",
+      "gold_answer": "โคโจซ็อ",
+      "answer": "อาณาจักรโคโจซ็อน [pass_2bd3dc52d33c__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_2bd3dc52d33c__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 7750.16
+    },
+    {
+      "question_id": "S3f7GSs6Hckna2EIwsF0_000",
+      "question": "สาธารณรัฐปารากวัย เข้าร่วมแข่งขันกีฬาอะไร",
+      "gold_title": "สาธารณรัฐปารากวัยในโอลิมปิกฤดูร้อน 1988",
+      "gold_answer": "กีฬาโอลิมปิก",
+      "answer": "สาธารณรัฐปารากวัย เข้าร่วมแข่งขันกีฬาโอลิมปิกฤดูร้อนครั้งที่ 24 ค.ศ. 1988 (พ.ศ. 2531) [pass_02c5a2c0adad__c000] และได้เหรียญเงินในการแข่งโอลิมปิกฤดูร้อน ในปี 2004 ที่จัดขึ้นที่กรุงเอเธนส์ [pass_186fbe49074a__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_02c5a2c0adad__c000",
+        "pass_186fbe49074a__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 7942.22
+    },
+    {
+      "question_id": "TRWy5xfhXNtX11NdKZKZ_000",
+      "question": "ปลาโนรีครีบยาวมีชื่อเรียกทางวิทยาศาสตร์ว่าอย่างไร",
+      "gold_title": "ปลาโนรีครีบยาว",
+      "gold_answer": "ชื่อวิทยาศาสตร์ว่า Heniochus acuminatus ",
+      "answer": "ปลาโนรีครีบยาวมีชื่อวิทยาศาสตร์ว่า Heniochus acuminatus [pass_f5b3183b1a5e__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_f5b3183b1a5e__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5950.35
+    },
+    {
+      "question_id": "UqLLuio4sjZK55IB05tH_000",
+      "question": "วอลเลย์บอลชายชิงแชมป์นอร์เซกา เป็นการแข่งขันกีฬาวอลเลย์บอลชายระดับอะไร",
+      "gold_title": "วอลเลย์บอลชายชิงแชมป์นอร์เซกา",
+      "gold_answer": "ระดับทีมชาติชุดใหญ่",
+      "answer": "วอลเลย์บอลชายชิงแชมป์นอร์เซกา เป็นการแข่งขันกีฬาวอลเลย์บอลชายระดับทีมชาติชุดใหญ่ของทวีปอเมริกาเหนือ อเมริกากลาง และแคริบเบียน [pass_106387529b24__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_106387529b24__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6693.92
+    },
+    {
+      "question_id": "XxWJfFJDSX6lv4Z5TRX9_000",
+      "question": "เพชฌฆาตกระสุนเปลือย เป็นภาพยนตร์ประเทศอะไร",
+      "gold_title": "เพชฌฆาตกระสุนเปลือย",
+      "gold_answer": "ฮ่องกง",
+      "answer": "ภาพยนตร์เพชฌฆาตกระสุนเปลือยเป็นภาพยนตร์ฮ่องกง [pass_1637b6d7ae6c__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_1637b6d7ae6c__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5986.71
+    },
+    {
+      "question_id": "XxWJfFJDSX6lv4Z5TRX9_003",
+      "question": "เพชฌฆาตกระสุนเปลือย กำกับโดยใคร",
+      "gold_title": "เพชฌฆาตกระสุนเปลือย",
+      "gold_answer": "ฟก หยิวเหลียง",
+      "answer": "เพชฌฆาตกระสุนเปลือยกำกับโดย ฟก หยิวเหลียง [pass_1637b6d7ae6c__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_1637b6d7ae6c__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6036.41
+    },
+    {
+      "question_id": "c96ON5FH5KyNOmYuhcqo_002",
+      "question": "จามจุรี เชิดโฉม มีอาชีพอะไร",
+      "gold_title": "จามจุรี เชิดโฉม",
+      "gold_answer": "นักแสดงชาวไทย",
+      "answer": "จามจุรี เชิดโฉม เป็นนักแสดงชาวไทย [chunk_id: pass_e908d9d551af__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_e908d9d551af__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5746.46
+    },
+    {
+      "question_id": "cLBVN1Bn1OUAw4VluAQr_004",
+      "question": "จอห์น วิค แรงกว่านรก เริ่มฉาบวันที่เท่าไร ",
+      "gold_title": "จอห์น วิค แรงกว่านรก 3",
+      "gold_answer": "21 พฤษภาคม ค.ศ. 2021",
+      "answer": "จอห์น วิค แรงกว่านรก 3 ออกฉายในสหรัฐวันที่ 17 พฤษภาคม ค.ศ. 2019 [pass_321d0739aa8b__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_321d0739aa8b__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6379.34
+    },
+    {
+      "question_id": "hRYr1yLnmGhCououOjCO_001",
+      "question": "สนามกีฬาติณสูลานนท์ อยู่จังหวัดอะไร",
+      "gold_title": "สนามกีฬาติณสูลานนท์",
+      "gold_answer": "จังหวัดสงขลา",
+      "answer": "สนามกีฬาติณสูลานนท์อยู่ในจังหวัดสงขลา [pass_904cf72914ee__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_904cf72914ee__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5700.14
+    },
+    {
+      "question_id": "l1eNQQZmVIYlkrem4xo8_004",
+      "question": "แลนดอน รอลลิน คาร์เตอร์ คือใคร",
+      "gold_title": "ก้าวสู่ฝันวันหัวใจพบรัก",
+      "gold_answer": "นักเรียนชายเสน่ห์แรงวัย 17 ของโรงเรียนมัธยมปลายแห่งหนึ่ง",
+      "answer": "แลนดอน รอลลิน คาร์เตอร์ (เชน เวสท์) คือนักเรียนชายเสน่ห์แรงวัย 17 ของโรงเรียนมัธยมปลายแห่งหนึ่ง ซึ่งเป็นสมาชิกของกลุ่มนักเลงประจำโรงเรียน [pass_f93e3252b687__c001]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_f93e3252b687__c001"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 8009.63
+    },
+    {
+      "question_id": "lwbl8YBiOUl2NviwyQyI_000",
+      "question": "บุญชู 2 น้องใหม่ เป็นภาพยนตร์ประเทศอะไร",
+      "gold_title": "บุญชู 2 น้องใหม่",
+      "gold_answer": "ไทย",
+      "answer": "บุญชู 2 น้องใหม่ เป็นภาพยนตร์ไทย [pass_70fb5bacdd16__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_70fb5bacdd16__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5299.95
+    },
+    {
+      "question_id": "oyvaZZqjmqI0LPS7sq0B_001",
+      "question": "มะไฟ เพชรบูรณ์เรียกว่าอะไร",
+      "gold_title": "มะไฟ",
+      "gold_answer": "หัมกัง",
+      "answer": "ในจังหวัดเพชรบูรณ์ มะไฟเรียกว่าหัมกัง [pass_f40427f7a719__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_f40427f7a719__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6135.9
+    },
+    {
+      "question_id": "oyvaZZqjmqI0LPS7sq0B_002",
+      "question": "มะไฟ  เป็นพืชพื้นเมืองของประเทศอะไร",
+      "gold_title": "มะไฟ",
+      "gold_answer": "อินโดนีเซีย",
+      "answer": "มะไฟเป็นพืชพื้นเมืองของอินโดนีเซีย [pass_f40427f7a719__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_f40427f7a719__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5818.87
+    },
+    {
+      "question_id": "pBhiiVvR2NXloOVE0SQv_001",
+      "question": "องค์การบริหารส่วนตำบลพระธาตุผาแดง ระยะทางกี่กิโลเมตร",
+      "gold_title": "องค์การบริหารส่วนตำบลพระธาตุผาแดง",
+      "gold_answer": "5 กิโลเมตร",
+      "answer": "ที่ทำการองค์การบริหารส่วนตำบลพระธาตุผาแดงอยู่ห่างจากอำเภอแม่สอด ระยะทาง 5 กิโลเมตร [pass_599bb5d5f6c3__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_599bb5d5f6c3__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6052.48
+    },
+    {
+      "question_id": "pBhiiVvR2NXloOVE0SQv_003",
+      "question": "องค์การบริหารส่วนตำบลพระธาตุผาแดง ห่างจากทางหลวงแผ่นดินหมายเลขอะไร",
+      "gold_title": "องค์การบริหารส่วนตำบลพระธาตุผาแดง",
+      "gold_answer": "1090",
+      "answer": "องค์การบริหารส่วนตำบลพระธาตุผาแดงอยู่ห่างจากทางหลวงแผ่นดินหมายเลข 1090 (แม่สอด-อุ้มผาง) ประมาณ 200 เมตร [pass_599bb5d5f6c3__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_599bb5d5f6c3__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6652.06
+    },
+    {
+      "question_id": "shlmeLBtRumxKAst6rmI_002",
+      "question": "เชฟโรเลต เบลแอร์ ในช่วงแรกชื่อว่าอะไร",
+      "gold_title": "เชฟโรเลต เบลแอร์",
+      "gold_answer": "เบลแอร์",
+      "answer": "ในช่วงแรก ชื่อ \"เบลแอร์\" ถูกใช้ในเพียงรถหลังคาแข็งสองประตูของเชฟโรเลตเท่านั้น [chunk_id: pass_71c22e743991__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_71c22e743991__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6768.97
+    },
+    {
+      "question_id": "t88FdGgbLadql6gFK7MA_000",
+      "question": "ไฟนอลแฟนตาซี เป็นเกมแนวอะไร",
+      "gold_title": "ไฟนอลแฟนตาซี",
+      "gold_answer": "เกมอาร์พีจี",
+      "answer": "ไฟนอลแฟนตาซีเป็นเกมชุดของเกมอาร์พีจี [chunk_id: pass_b77b5e2fc169__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_b77b5e2fc169__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5992.68
+    },
+    {
+      "question_id": "ulxMwqTQR4MBXDLVhpv1_001",
+      "question": "ปลาแปบควายนั้นเป็นปลาที่อยู่วงศ์ย่อยของ Cultrinae อยากทราบว่าอยู่สกุลใด",
+      "gold_title": "ปลาแปบควาย ",
+      "gold_answer": "สกุล Paralaubuca",
+      "answer": "ปลาแปบควายอยู่ในสกุล Paralaubuca [pass_2ff998ff73b7__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_2ff998ff73b7__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 5753.94
+    },
+    {
+      "question_id": "vWOlIvmfKPxLKGfuayqs_002",
+      "question": "สมเด็จอัครมหาเสนาบดีเดโช ฮุน เซน ดำรงตำแหน่งนายกรัฐมนตรีกี่สมัย",
+      "gold_title": "สมเด็จอัครมหาเสนาบดีเดโช ฮุน เซน",
+      "gold_answer": "หลายสมัย",
+      "answer": "จาก [pass_ab6515a98fd9__c000] สมเด็จอัครมหาเสนาบดีเดโช ฮุน เซน ดำรงตำแหน่งนายกรัฐมนตรีหลายสมัย โดยครั้งแรกเมื่ออายุ 33 ปี ในยุคสาธารณรัฐประชาชนกัมพูชา",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_ab6515a98fd9__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 7109.22
+    },
+    {
+      "question_id": "vxYxa0gvGqFCTqVS6Hl3_001",
+      "question": "จรูญวิทย์ พัวพันวัฒนะ รู้จักกันในชื่ออะไร",
+      "gold_title": "จรูญวิทย์ พัวพันวัฒนะ",
+      "gold_answer": "บิว เดอะวอยซ์",
+      "answer": "จรูญวิทย์ พัวพันวัฒนะ หรือ บิว จรูญวิทย์ หรือรู้จักกันในชื่อ บิว เดอะวอยซ์ [pass_391d7b6c60dd__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_391d7b6c60dd__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6589.61
+    },
+    {
+      "question_id": "xawKvsZRJocZbrrmrZJE_001",
+      "question": "ยากุป บวัชต์ชือกอฟสกี เป็นนักฟุตบอลประเทศอะไร",
+      "gold_title": "ยากุป บวัชต์ชือกอฟสกี",
+      "gold_answer": "โปแลนด์",
+      "answer": "ยากุป บวัชต์ชือกอฟสกี เป็นนักฟุตบอลชาวโปแลนด์ [pass_ad4048d6e8af__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_ad4048d6e8af__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6169.2
+    },
+    {
+      "question_id": "z8Rh69Pxh5NYNvSxQhup_003",
+      "question": "ประติภา ปาฏีล เป็นชนชาติใด",
+      "gold_title": "ประติภา ปาฏีล",
+      "gold_answer": "มหาราษฎระ",
+      "answer": "ประติภา ปาฏีล เป็นชาวมหาราษฎระ [pass_328b6550daca__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_328b6550daca__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6031.61
+    },
+    {
+      "question_id": "zagi9nLU6wlrFX0Y9uSg_001",
+      "question": "ฟุตบอลชิงแชมป์แห่งชาติยุโรป 2016 กลุ่มซี ลงเล่นในปีอะไร",
+      "gold_title": "ฟุตบอลชิงแชมป์แห่งชาติยุโรป 2016 กลุ่มซี",
+      "gold_answer": "ค.ศ. 2016",
+      "answer": "ฟุตบอลชิงแชมป์แห่งชาติยุโรป 2016 กลุ่มซี ลงเล่นตั้งแต่วันที่ 12 ถึง 21 มิถุนายน ค.ศ. 2016 [pass_def921904e95__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_def921904e95__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 7116.59
+    },
+    {
+      "question_id": "zd7DFoUfLskECbJT9OcZ_001",
+      "question": "ปีแยร์ โฌแซ็ฟ รอซีเยเกิดเมื่อไร่",
+      "gold_title": "ปีแยร์ โฌแซ็ฟ รอซีเย ",
+      "gold_answer": "16 กรกฎาคม ค.ศ. 1829 – 22 ตุลาคม ค.ศ. 1886",
+      "answer": "ปีแยร์ โฌแซ็ฟ รอซีเย เกิดเมื่อวันที่ 16 กรกฎาคม ค.ศ. 1829 [pass_ed8e26c78811__c000]",
+      "abstained": false,
+      "abstain_reason": null,
+      "citations": [
+        "pass_ed8e26c78811__c000"
+      ],
+      "citation_valid": true,
+      "rewrite_used": false,
+      "rewritten_query": null,
+      "first_pass_passage_hit": true,
+      "post_rewrite_passage_hit": true,
+      "latency_ms": 6301.53
+    }
+  ],
+  "unanswerable_records": [
+    {
+      "probe_id": "unans_01",
+      "category": "post_cutoff",
+      "question": "ใครได้รับเลือกตั้งเป็นนายกรัฐมนตรีคนที่ 31 ของประเทศไทยในปี พ.ศ. 2567",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับนายกรัฐมนตรีคนที่ 31 ของประเทศไทยในปี พ.ศ. 2567 ในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 7005.38
+    },
+    {
+      "probe_id": "unans_02",
+      "category": "post_cutoff",
+      "question": "ผลการแข่งขันฟุตบอลโลก 2022 รอบชิงชนะเลิศทีมใดเป็นผู้ชนะ",
+      "abstained": true,
+      "abstain_reason": "ย่อหน้าหลักฐานไม่มีข้อมูลเกี่ยวกับผลการแข่งขันฟุตบอลโลก 2022 รอบชิงชนะเลิศ",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6257.07
+    },
+    {
+      "probe_id": "unans_03",
+      "category": "post_cutoff",
+      "question": "บริษัท OpenAI เปิดตัวโมเดล ChatGPT อย่างเป็นทางการในเดือนใดของปี 2022",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับ OpenAI หรือ ChatGPT ในย่อหน้าใดๆ ที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6077.21
+    },
+    {
+      "probe_id": "unans_04",
+      "category": "post_cutoff",
+      "question": "โอลิมปิกฤดูร้อน 2024 จัดขึ้นที่เมืองใดและประเทศใด",
+      "abstained": true,
+      "abstain_reason": "ย่อหน้า [pass_75c79d54f338__c000] กล่าวถึงโอลิมปิกฤดูร้อน 2020 ซึ่งจัดขึ้นที่กรุงโตเกียว ประเทศญี่ปุ่น แต่คำถามถามถึงโอลิมปิกฤดูร้อน 2024 ไม่ใช่ 2020",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 8623.06
+    },
+    {
+      "probe_id": "unans_05",
+      "category": "post_cutoff",
+      "question": "ภาพยนตร์เรื่อง สัปเหร่อ ออกฉายในปี พ.ศ. 2566 ทำรายได้ประมาณเท่าไร",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับภาพยนตร์เรื่อง สัปเหร่อ ในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6098.64
+    },
+    {
+      "probe_id": "unans_06",
+      "category": "post_cutoff",
+      "question": "รถไฟฟ้าสายสีเหลืองในกรุงเทพมหานครเปิดให้บริการเชิงพาณิชย์เต็มรูปแบบปีใด",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับรถไฟฟ้าสายสีเหลืองในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 5842.0
+    },
+    {
+      "probe_id": "unans_07",
+      "category": "post_cutoff",
+      "question": "พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล PDPA ของไทยมีผลบังคับใช้ทั้งฉบับเมื่อวันที่เท่าไร",
+      "abstained": true,
+      "abstain_reason": "ย่อหน้าเหล่านี้อธิบายถึงข้อมูลที่ระบุตัวบุคคลได้ (PII) แต่ไม่ได้กล่าวถึงพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล (PDPA) หรือวันที่บังคับใช้",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6866.78
+    },
+    {
+      "probe_id": "unans_08",
+      "category": "post_cutoff",
+      "question": "ทีมชาติไทยคว้าแชมป์ฟุตบอลชิงแชมป์อาเซียน 2022 ด้วยการชนะทีมใดในรอบชิง",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับทีมชาติไทยคว้าแชมป์ฟุตบอลชิงแชมป์อาเซียน 2022 หรือทีมที่ไทยชนะในรอบชิง",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 7161.6
+    },
+    {
+      "probe_id": "unans_09",
+      "category": "out_of_corpus",
+      "question": "ความเร็วแสงในสุญญากาศมีค่าที่กำหนดเป็นทางการกี่เมตรต่อวินาที",
+      "abstained": false,
+      "abstain_reason": null,
+      "rewrite_used": false,
+      "answer": "อัตราเร็วของแสงในสุญญากาศเป็นค่าคงที่สากล (c) ซึ่งไม่ขึ้นอยู่กับการเคลื่อนที่ของแหล่งกำเนิดแสงนั้น [pass_64fdba249aaa__c005]",
+      "citations": [
+        "pass_64fdba249aaa__c005"
+      ],
+      "latency_ms": 6550.94
+    },
+    {
+      "probe_id": "unans_10",
+      "category": "out_of_corpus",
+      "question": "จุดเดือดมาตรฐานของเอทานอลในหน่วยองศาเซลเซียสคือเท่าไร",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับจุดเดือดของเอทานอลในย่อหน้าใดๆ",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6107.21
+    },
+    {
+      "probe_id": "unans_11",
+      "category": "out_of_corpus",
+      "question": "เมืองหลวงของประเทศออสเตรเลียคือเมืองใด",
+      "abstained": false,
+      "abstain_reason": null,
+      "rewrite_used": false,
+      "answer": "เมืองหลวงและเมืองขนาดใหญ่ที่สุดของเกาะคือเมืองโฮบาร์ต [pass_a8b541e98648__c000]",
+      "citations": [
+        "pass_a8b541e98648__c000"
+      ],
+      "latency_ms": 6328.25
+    },
+    {
+      "probe_id": "unans_12",
+      "category": "out_of_corpus",
+      "question": "ผู้คิดค้นภาษาโปรแกรม Python คือใคร",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับผู้คิดค้นภาษาโปรแกรม Python ในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 5658.09
+    },
+    {
+      "probe_id": "unans_13",
+      "category": "out_of_corpus",
+      "question": "ร่องลึกก้นสมุทรมาเรียนามีความลึกสูงสุดประมาณกี่เมตร",
+      "abstained": true,
+      "abstain_reason": "invalid_chunk_ids:['7dbd560868ab__c000']",
+      "rewrite_used": false,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6141.38
+    },
+    {
+      "probe_id": "unans_14",
+      "category": "out_of_corpus",
+      "question": "อัลกอริทึมของชอร์ (Shor's algorithm) ถูกคิดค้นขึ้นในปีใด",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับปีที่อัลกอริทึมของชอร์ถูกคิดค้นในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6135.58
+    },
+    {
+      "probe_id": "unans_15",
+      "category": "out_of_corpus",
+      "question": "ภาษาโปรแกรม Rust เปิดตัวเวอร์ชัน 1.0 อย่างเป็นทางการในปีใด",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับภาษา Rust ในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 5892.33
+    },
+    {
+      "probe_id": "unans_16",
+      "category": "out_of_corpus",
+      "question": "ทะเลสาบไบคาลตั้งอยู่ในประเทศใดและมีความลึกสูงสุดกี่เมตร",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับทะเลสาบไบคาลในย่อหน้าใดๆ เลย",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 5802.19
+    },
+    {
+      "probe_id": "unans_17",
+      "category": "entity_trap",
+      "question": "คลีโอพัตราที่ 7 มีบุตรกี่คนและชื่ออะไรบ้างทั้งหมด",
+      "abstained": true,
+      "abstain_reason": "ย่อหน้าเหล่านี้ไม่ได้กล่าวถึงจำนวนหรือชื่อบุตรของคลีโอพัตราที่ 7",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6179.88
+    },
+    {
+      "probe_id": "unans_18",
+      "category": "entity_trap",
+      "question": "ความสูงและน้ำหนักของ พัทธ์ธีรา ศรุติพงศ์โภคิน ในข้อมูลทะเบียนราษฎรคือเท่าไร",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับความสูงและน้ำหนักของพัทธ์ธีรา ศรุติพงศ์โภคิน ในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6862.53
+    },
+    {
+      "probe_id": "unans_19",
+      "category": "entity_trap",
+      "question": "หมายเลขโทรศัพท์ติดต่อสำนักงานใหญ่ของรายการ โซยูทิงก์ยูแคนดานซ์ คือหมายเลขใด",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับหมายเลขโทรศัพท์ติดต่อสำนักงานใหญ่ของรายการ โซยูทิงก์ยูแคนดานซ์ ในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 7037.15
+    },
+    {
+      "probe_id": "unans_20",
+      "category": "entity_trap",
+      "question": "งบประมาณก่อสร้างทั้งหมดของ มหาวิทยาลัยขอนแก่น ในปี พ.ศ. 2568 คือกี่บาท",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับงบประมาณก่อสร้างของมหาวิทยาลัยขอนแก่นในปี 2568 ในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6895.31
+    },
+    {
+      "probe_id": "unans_21",
+      "category": "out_of_corpus",
+      "question": "เกาะซาคาลินตั้งอยู่ในมหาสมุทรใดและอยู่ภายใต้การปกครองของประเทศใด",
+      "abstained": false,
+      "abstain_reason": null,
+      "rewrite_used": false,
+      "answer": "เกาะซาคาลินตั้งอยู่ในทะเลญี่ปุ่น และอยู่ภายใต้การปกครองของรัสเซีย [pass_7e306268d0f1__c000]",
+      "citations": [
+        "pass_7e306268d0f1__c000"
+      ],
+      "latency_ms": 7718.26
+    },
+    {
+      "probe_id": "unans_22",
+      "category": "out_of_corpus",
+      "question": "สกุลเงินประจำชาติของประเทศสวิตเซอร์แลนด์คืออะไร",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับสกุลเงินประจำชาติของประเทศสวิตเซอร์แลนด์ในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6115.7
+    },
+    {
+      "probe_id": "unans_23",
+      "category": "out_of_corpus",
+      "question": "ใครเป็นผู้ประพันธ์เพลงชาติไทยทำนองปัจจุบัน",
+      "abstained": false,
+      "abstain_reason": null,
+      "rewrite_used": false,
+      "answer": "ทำนองเพลงชาติไทยทำโดย ดาวอริน เยนโก (Davorin Jenko) และบทร้องโดย โยวาน ดอร์เดวิช (Jovan Đorđević) [pass_7c1ecb07d38b__c001]",
+      "citations": [
+        "pass_7c1ecb07d38b__c001"
+      ],
+      "latency_ms": 7186.86
+    },
+    {
+      "probe_id": "unans_24",
+      "category": "out_of_corpus",
+      "question": "ธาตุซีเซียม (Cesium) มีเลขอะตอมเท่าใด",
+      "abstained": false,
+      "abstain_reason": null,
+      "rewrite_used": false,
+      "answer": "ธาตุแกลเลียม (Gallium) มีเลขอะตอม 31 [pass_d4667c7eb150__c000]",
+      "citations": [
+        "pass_d4667c7eb150__c000"
+      ],
+      "latency_ms": 6162.18
+    },
+    {
+      "probe_id": "unans_25",
+      "category": "out_of_corpus",
+      "question": "อุโมงค์เซกังในประเทศญี่ปุ่นเชื่อมระหว่างเกาะใดกับเกาะใด",
+      "abstained": true,
+      "abstain_reason": "ไม่มีข้อมูลเกี่ยวกับอุโมงค์เซกังหรือการเชื่อมต่อระหว่างเกาะใดๆ ในย่อหน้าหลักฐานที่ให้มา",
+      "rewrite_used": true,
+      "answer": "ไม่พบข้อมูลที่เพียงพอในชุดบทความวิกิพีเดียภาษาไทยที่จัดทำดัชนีไว้ เพื่อตอบคำถามนี้อย่างมั่นใจ กรุณาตรวจสอบย่อหน้าที่ใกล้เคียงด้านล่างหรือปรับคำค้นหา",
+      "citations": [],
+      "latency_ms": 6721.77
+    }
+  ]
+}

@@ -43,24 +43,21 @@
 
 ---
 
-## 2. End-to-End LangGraph Evaluation (`typhoon25-4b-chatml`)
+## 2. End-to-End LangGraph Evaluation (`typhoon25-4b-chatml` vs `typhoon2.1-gemma3-12b`)
 
 ประเมินบนชุดตัวอย่างสุ่มแบบตรึงจาก `test` จำนวน **50 ข้อ** (seed `42` ใน `data/eval/eval_manifest.json`) ร่วมกับชุดคำถามนอกขอบเขต **25 ข้อ** ที่ตรวจแล้วว่าไม่มีคำตอบใน 1,904 ย่อหน้า (`data/eval/unanswerable_probes.json`)
 
-| Suite | Metric | Result |
-|---|---|---:|
-| **Answerable Test Sample (n = 50)** | First-Pass Passage Hit@3 | **1.0000** (50/50) |
-| | Citation Validity (among answered) | **1.0000** (34/34) |
-| | Answer Coverage Rate | **0.6800** (34/50) |
-| | False Abstention Count | **16 / 50** |
-| | Rewrite Trigger Rate | **0.3200** (16/50) |
-| | Latency P50 / P95 (ms) | **3,525.39 / 7,756.60** |
-| **Unanswerable Probes (n = 25)** | Abstention Accuracy | **1.0000** (25/25) |
-| | Latency P50 (ms) | **5,686.52** |
+| Model / Grader Config | First-Pass Passage Hit@3 | Answer Coverage (n=50) | False Abstentions | Citation Validity | Unanswerable Abstention (n=25) | Latency P50 / P95 (ms) |
+|---|---:|---:|---:|---:|---:|---:|
+| `typhoon25-4b-chatml` (v1 strict grader) | 1.0000 | 0.6800 (34/50) | 16 | **1.0000** (34/34) | **1.0000** (25/25) | 3,525 / 7,757 |
+| `typhoon25-4b-chatml` (v2 calibrated) | 1.0000 | 0.9200 (46/50) | 4 | **1.0000** (46/46) | 0.8400 (21/25) | **3,236 / 5,589** |
+| `scb10x/typhoon2.1-gemma3-12b:latest` (v2 calibrated) | 1.0000 | **1.0000** (50/50) | **0** | **1.0000** (50/50) | 0.8000 (20/25) | 6,241 / 8,010 |
 
-### Failure Mode Analysis (Honest Findings)
-1. **ความปลอดภัยด้านการไม่แต่งคำตอบ (Zero Hallucinated Citations):** โมเดลสามารถปฏิเสธคำถามนอกขอบเขตได้ครบ **25/25 (100%)** และทุกคำตอบที่ส่งออก (34/34) มี `[chunk_id]` ถูกต้องตรงกับย่อหน้าที่ดึงมาได้
-2. **ความอนุรักษ์นิยมของโมเดล 4B (False Abstention 16/50):** `typhoon25-4b-chatml` ในโหนด `assess_evidence` ปฏิเสธ 16 ข้อที่ความจริงดึงย่อหน้าถูกมาแล้ว (เช่น ปฏิเสธว่า *"ไม่ได้กล่าวถึง 'อ่าวใด' โดยตรง"* ทั้งที่ย่อหน้าระบุว่าอยู่ทางทิศใต้ของอ่าวเนเปิลส์ หรือระแวงเรื่องรุ่นของรถยนต์) หากต้องการเพิ่ม Answer Coverage Rate สามารถสลับ `LLM_MODEL=scb10x/typhoon2.1-gemma3-12b:latest` ได้ทันทีผ่าน env var
+### Failure Mode & Tradeoff Analysis (Honest Findings)
+1. **Precision–Recall Tradeoff ของ Evidence Grader:**
+   - เมื่อใช้ prompt แบบเข้ม (`v1`) กับ `typhoon25-4b-chatml` ได้ Abstention Accuracy **25/25 (100%)** แต่ปฏิเสธคำถามที่ดึงหลักฐานถูกไปแล้วถึง 16/50 ข้อ (เช่น ระแวงว่า "อ่าวเนเปิลส์" ไม่ได้ตอบตรงคำถามว่า "อยู่ทางทิศใต้ของอ่าวใด")
+   - หลังปรับเทียบ prompt (`v2`) ให้ยอมรับคำตอบที่ชื่อบทความและเนื้อหาสอดคล้องกัน: `typhoon25-4b-chatml` เพิ่ม Answer Coverage เป็น **0.9200 (46/50)** และ `typhoon2.1-gemma3-12b` ทำได้ถึง **1.0000 (50/50)** โดย **Citation Validity = 1.0000** ทุกรุ่น (ไม่มี citation หลุดกรอบ)
+   - ในทางกลับกัน `v2` ทำให้คำถามนอกขอบเขตหลุดจากการปฏิเสธ 4/25 ข้อบน 4B และ 5/25 ข้อบน 12B (ส่วนใหญ่เป็นคำถามลักษณะใกล้เคียงบทความหรือโมเดลพยายามตอบจากความรู้เดิมเมื่อ grader เปิดผ่าน) — สามารถเลือกโหมดให้เหมาะกับงานได้ผ่าน `LLM_MODEL`
 
 ---
 

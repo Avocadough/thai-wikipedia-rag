@@ -1,6 +1,7 @@
 """Evaluate LangGraph end-to-end on frozen 50-question test sample + 25 unanswerable probes."""
 from __future__ import annotations
 
+import argparse
 import json
 import statistics
 import sys
@@ -21,6 +22,15 @@ from src.retrieval.lexical import ThaiLexicalRetriever
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Evaluate LangGraph end-to-end.")
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=None,
+        help="Optional output JSON path (defaults to research/results/graph_eval.json)",
+    )
+    args = parser.parse_args()
+
     settings = Settings.from_env()
     manifest_path = settings.project_root / "data" / "eval" / "eval_manifest.json"
     probes_path = settings.project_root / "data" / "eval" / "unanswerable_probes.json"
@@ -153,7 +163,10 @@ def main() -> None:
 
     out_dir = settings.project_root / "research" / "results"
     out_dir.mkdir(parents=True, exist_ok=True)
-    out_path = out_dir / "graph_eval.json"
+    out_path = args.output if args.output is not None else (out_dir / "graph_eval.json")
+    if not out_path.is_absolute():
+        out_path = (settings.project_root / out_path).resolve()
+    out_path.parent.mkdir(parents=True, exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(
             {
