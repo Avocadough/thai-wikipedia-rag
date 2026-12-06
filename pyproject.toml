@@ -1,3 +1,15 @@
+[project]
+name = "thai-wikipedia-rag"
+version = "1.0.0"
+description = "Thai Wikipedia RAG: Hybrid Retrieval (BM25 + Qdrant bge-m3 + RRF), LangGraph Grounded QA, and FastAPI Search/Compare UI"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

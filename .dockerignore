@@ -1,0 +1,11 @@
+.git/
+.venv/
+data/
+docs/
+research/
+tests/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+HANDOFF.md
