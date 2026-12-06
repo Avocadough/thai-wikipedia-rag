@@ -69,11 +69,20 @@ $env:APP_PORT = "8010"; docker compose up -d --build app
 2. **Compare Mode (3-Way Side-by-Side: Lexical BM25 vs Qdrant Dense vs Hybrid RRF):**
    ![Thai Wikipedia RAG 3-Way Compare Mode](docs/screenshots/compare-mode.png)
 
-### 4. รันชุดทดสอบและประเมินผล
+### 5. รันชุดทดสอบและประเมินผล
 ```powershell
 .\.venv\Scripts\pytest.exe -v
 .\.venv\Scripts\python.exe scripts/eval_retrieval.py --split test
 .\.venv\Scripts\python.exe scripts/eval_graph.py
+```
+
+### 6. ขยายคลังบทความวิกิพีเดียไทยผ่าน MediaWiki API (แยก Collection)
+ดึงบทความจริงจาก `th.wikipedia.org/w/api.php` มารวมกับ 1,904 ย่อหน้าเดิมใน collection แยก (`thai_wiki_expanded_v1`) โดยไม่กระทบชุดวัดผล `thai_wiki_iapp_v1`:
+```powershell
+.\.venv\Scripts\python.exe -u scripts/expand_wiki_corpus.py --limit 100
+$env:QDRANT_COLLECTION = "thai_wiki_expanded_v1"
+$env:LEXICAL_INDEX_PATH = "data/index/lexical_expanded_bm25.json"
+.\.venv\Scripts\uvicorn.exe src.api.server:app --host 127.0.0.1 --port 8000
 ```
 
 ## สรุปผลประเมินบนชุดตรึง `test` (n = 759)
