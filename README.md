@@ -53,6 +53,15 @@ ollama pull bge-m3
 .\.venv\Scripts\uvicorn.exe src.api.server:app --host 127.0.0.1 --port 8000
 ```
 
+### 4. รันด้วย Docker Compose (Qdrant Server + FastAPI App)
+เหมาะสำหรับฝึกใช้งาน Qdrant แบบ Client–Server พร้อมเปิด Qdrant Web Dashboard (`http://127.0.0.1:6333/dashboard`):
+```powershell
+docker compose up -d qdrant
+$env:QDRANT_URL = "http://127.0.0.1:6333"; .\.venv\Scripts\python.exe -u scripts/build_index.py
+$env:APP_PORT = "8010"; docker compose up -d --build app
+```
+*(หมายเหตุ: ค่าเริ่มต้นของ `APP_PORT` คือ `8000` และสามารถกำหนดเป็น `8010` ได้หากพอร์ต `8000` ถูกบริการอื่นใช้อยู่; container `app` เชื่อมต่อ Ollama บนเครื่องโฮสต์ผ่าน `http://host.docker.internal:11434`)*
+
 ## ตัวอย่างหน้าจอการใช้งาน (Web UI Screenshots)
 
 1. **Search & RAG (Grounded Answer + Citation Highlight + LangGraph Trace):**

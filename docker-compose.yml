@@ -11,7 +11,7 @@ services:
   app:
     build: .
     ports:
-      - "8000:8000"
+      - "${APP_PORT:-8000}:8000"
     environment:
       QDRANT_URL: "http://qdrant:6333"
       QDRANT_COLLECTION: "thai_wiki_iapp_v1"
