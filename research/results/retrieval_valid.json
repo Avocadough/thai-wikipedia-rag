@@ -1,0 +1,1137 @@
+{
+  "split": "valid",
+  "embedding_model": "bge-m3",
+  "chunk_size": 800,
+  "chunk_overlap": 160,
+  "rrf_k": 60,
+  "summary": {
+    "lexical": {
+      "total": 750,
+      "gold_evidence_hit_at_3": 0.9347,
+      "gold_evidence_hit_at_1": 0.8413,
+      "gold_evidence_hit_at_5": 0.9493,
+      "passage_hit_at_3": 0.94,
+      "mrr_at_5": 0.8884,
+      "latency_p50_ms": 5.7,
+      "latency_p95_ms": 14.42,
+      "latency_mean_ms": 6.6
+    },
+    "dense": {
+      "total": 750,
+      "gold_evidence_hit_at_3": 0.892,
+      "gold_evidence_hit_at_1": 0.8413,
+      "gold_evidence_hit_at_5": 0.9093,
+      "passage_hit_at_3": 0.8973,
+      "mrr_at_5": 0.8696,
+      "latency_p50_ms": 181.54,
+      "latency_p95_ms": 235.71,
+      "latency_mean_ms": 193.46
+    },
+    "hybrid": {
+      "total": 750,
+      "gold_evidence_hit_at_3": 0.932,
+      "gold_evidence_hit_at_1": 0.864,
+      "gold_evidence_hit_at_5": 0.9453,
+      "passage_hit_at_3": 0.9347,
+      "mrr_at_5": 0.898,
+      "latency_p50_ms": 190.23,
+      "latency_p95_ms": 247.4,
+      "latency_mean_ms": 195.57
+    }
+  },
+  "paired_examples": {
+    "lexical_miss_dense_win": [
+      {
+        "question": "SNCF ย่อมาจากอะไร",
+        "gold_title": "แอ็สแอนเซแอ็ฟ",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_369860d1caf4__c003",
+            "title": "แอนนาเบลล์",
+            "score": 32.706879
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_79bacc380887__c000",
+            "title": "ก๊วยพู้",
+            "score": 23.147848
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f726db9c6a84__c000",
+            "title": "พิธีเหยา",
+            "score": 22.192026
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_320f21a6edcb__c000",
+            "title": "แอ็สแอนเซแอ็ฟ",
+            "score": 0.646973
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_c05a7db26714__c000",
+            "title": "เขตปริมณฑลและเมืองหลวงแห่งชาติ (เกาหลีใต้)",
+            "score": 0.465452
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_42ed43173314__c000",
+            "title": "หญิงข้ามเพศ",
+            "score": 0.456038
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_bcbf6d5beb51__c001",
+            "title": "เอ็นบีเอ็น เทเลวิชั่น",
+            "score": 0.026671
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_320f21a6edcb__c000",
+            "title": "แอ็สแอนเซแอ็ฟ",
+            "score": 0.016393
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_369860d1caf4__c003",
+            "title": "แอนนาเบลล์",
+            "score": 0.016393
+          }
+        ]
+      },
+      {
+        "question": "พลังงานที่ร่างกายต้องการในหนึ่งคือเท่าไหร่",
+        "gold_title": "สารอาหารที่แนะนำให้บริโภคประจำวันสำหรับคนไทยอายุตั้งแต่ 6 ปีขึ้นไป",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_924ff1ad6de1__c000",
+            "title": "ปอดช้ำ",
+            "score": 48.896201
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_585003f72bd1__c001",
+            "title": "เลเซอร์",
+            "score": 48.314059
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_7b307e8811d8__c001",
+            "title": "แบคทีเรีย",
+            "score": 47.550153
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_51bc400a3b65__c000",
+            "title": "สารอาหารที่แนะนำให้บริโภคประจำวันสำหรับคนไทยอายุตั้งแต่ 6 ปีขึ้นไป",
+            "score": 0.596173
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_95d479910c87__c000",
+            "title": "เซลล์ (ชีววิทยา)",
+            "score": 0.514074
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_3b5bc4f01e51__c000",
+            "title": "สโตน (หน่วยมวล)",
+            "score": 0.507254
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_6b0c078be1f5__c008",
+            "title": "อัลเบิร์ต ไอน์สไตน์",
+            "score": 0.027971
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_659d306570f2__c005",
+            "title": "แอนทราไซต์",
+            "score": 0.026754
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_51bc400a3b65__c000",
+            "title": "สารอาหารที่แนะนำให้บริโภคประจำวันสำหรับคนไทยอายุตั้งแต่ 6 ปีขึ้นไป",
+            "score": 0.016393
+          }
+        ]
+      },
+      {
+        "question": "มังคุดเป็นผลไม้และเป็นพรรณไม้ที่จัดอยู่ในวงศ์พรรณไม้ชนิดใด",
+        "gold_title": "มังคุด ",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_a169d4cce351__c000",
+            "title": "ชมพูสิริน",
+            "score": 65.827261
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_43bbca58368c__c000",
+            "title": "พีแคน",
+            "score": 64.720053
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f37ef4f3ebe7__c000",
+            "title": "ปลาช่อนข้าหลวง",
+            "score": 58.322305
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_71384ca29756__c000",
+            "title": "มังคุด",
+            "score": 0.686423
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_71384ca29756__c001",
+            "title": "มังคุด",
+            "score": 0.551247
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_43bbca58368c__c000",
+            "title": "พีแคน",
+            "score": 0.54475
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_71384ca29756__c000",
+            "title": "มังคุด",
+            "score": 0.032018
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_43bbca58368c__c000",
+            "title": "พีแคน",
+            "score": 0.032002
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_a82f370489f7__c000",
+            "title": "ปลาใบขนุน",
+            "score": 0.025004
+          }
+        ]
+      },
+      {
+        "question": "จีน อัลเลน แสดงภาพยนตร์กี่เรื่อง",
+        "gold_title": "จีน แฮกแมน",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_fa9c808c260c__c000",
+            "title": "ราเชล แม็กอดัมส์",
+            "score": 69.252382
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_ee5e711b366f__c000",
+            "title": "มาร์เชอ เกย์ ฮาร์เดน",
+            "score": 64.8817
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_69ea62634558__c000",
+            "title": "เลสลี นีลเซน",
+            "score": 64.783416
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_dbc1512872e2__c000",
+            "title": "จีน แฮกแมน",
+            "score": 0.570141
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_566f5dbc642f__c002",
+            "title": "วิน ดีเซล",
+            "score": 0.47455
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_c3b2e917d349__c000",
+            "title": "จาง จื้อหลิน",
+            "score": 0.473212
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_dbc1512872e2__c000",
+            "title": "จีน แฮกแมน",
+            "score": 0.032018
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_566f5dbc642f__c002",
+            "title": "วิน ดีเซล",
+            "score": 0.031054
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_69ea62634558__c000",
+            "title": "เลสลี นีลเซน",
+            "score": 0.030798
+          }
+        ]
+      },
+      {
+        "question": "ซิลิฟูลส์ ได้ออกเพลงใหม่ชื่อว่าอะไร",
+        "gold_title": "นักร้องนำโต วงซิลิฟูลส์ ลาออกจากวง",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_60ff34ce856e__c000",
+            "title": "นักร้องนำโต วงซิลิฟูลส์ ลาออกจากวง",
+            "score": 98.154745
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_14b664a31690__c000",
+            "title": "อัมบั้ม จุยซี วงซิลิฟูลส์",
+            "score": 88.764778
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_9a42ec4ddca3__c000",
+            "title": "ไร้สังกัด วงซิลิฟูลส์",
+            "score": 87.366054
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_9a42ec4ddca3__c000",
+            "title": "ไร้สังกัด วงซิลิฟูลส์",
+            "score": 0.669696
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_60ff34ce856e__c001",
+            "title": "นักร้องนำโต วงซิลิฟูลส์ ลาออกจากวง",
+            "score": 0.632364
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_60ff34ce856e__c003",
+            "title": "นักร้องนำโต วงซิลิฟูลส์ ลาออกจากวง",
+            "score": 0.616773
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_9a42ec4ddca3__c000",
+            "title": "ไร้สังกัด วงซิลิฟูลส์",
+            "score": 0.032266
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_14b664a31690__c000",
+            "title": "อัมบั้ม จุยซี วงซิลิฟูลส์",
+            "score": 0.031281
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_60ff34ce856e__c003",
+            "title": "นักร้องนำโต วงซิลิฟูลส์ ลาออกจากวง",
+            "score": 0.031258
+          }
+        ]
+      }
+    ],
+    "dense_miss_lexical_win": [
+      {
+        "question": "สร้างโดยไซมอน ฟูลเลอร์, ไนเจล ลิธโกว์, อัลเลน ชาพิโร และใคร ?",
+        "gold_title": "โซยูทิงก์ยูแคนดานซ์ ฤดูกาลที่ 5",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_82b41e9bf101__c000",
+            "title": "โซยูทิงก์ยูแคนดานซ์ ฤดูกาลที่ 5",
+            "score": 200.9305
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_48a656375c0c__c000",
+            "title": "วันไดเรกชัน",
+            "score": 54.041389
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_a3dd794ffc17__c001",
+            "title": "เฮเลน เคลเลอร์",
+            "score": 46.303179
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_ec9a9bee82f1__c000",
+            "title": "แซม ไรมี",
+            "score": 0.462096
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_dbc1512872e2__c000",
+            "title": "จีน แฮกแมน",
+            "score": 0.46078
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_9d56f79db57d__c000",
+            "title": "คริส วิลเลียมส์",
+            "score": 0.454616
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_1596b343655f__c000",
+            "title": "X-เม็น ศึกมนุษย์พลังเหนือโลก",
+            "score": 0.028543
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_82b41e9bf101__c000",
+            "title": "โซยูทิงก์ยูแคนดานซ์ ฤดูกาลที่ 5",
+            "score": 0.016393
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_ec9a9bee82f1__c000",
+            "title": "แซม ไรมี",
+            "score": 0.016393
+          }
+        ]
+      },
+      {
+        "question": "โดยเป็นรายการแข่งขันอะไร ?",
+        "gold_title": "โซยูทิงก์ยูแคนดานซ์ ฤดูกาลที่ 5",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_82b41e9bf101__c000",
+            "title": "โซยูทิงก์ยูแคนดานซ์ ฤดูกาลที่ 5",
+            "score": 58.193818
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_903ae26a29a4__c000",
+            "title": "ฟุตบอลชิงถ้วยพระราชทานประเภท ก.",
+            "score": 57.881146
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_5f9ed29ef714__c001",
+            "title": "แดเนียล บราวน์",
+            "score": 56.157981
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_7201ed438169__c000",
+            "title": "กรุงเทพกรังด์ปรีซ์",
+            "score": 0.534919
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_872c52445430__c000",
+            "title": "อีสปอร์ต",
+            "score": 0.509312
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_e2bbc9c3c657__c000",
+            "title": "ซิตคอม เป็นต่อ",
+            "score": 0.502204
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_872c52445430__c000",
+            "title": "อีสปอร์ต",
+            "score": 0.030835
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_903ae26a29a4__c000",
+            "title": "ฟุตบอลชิงถ้วยพระราชทานประเภท ก.",
+            "score": 0.028629
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_0200c1567279__c001",
+            "title": "สโมสรวอลเลย์บอลบางกอกกล๊าส",
+            "score": 0.028083
+          }
+        ]
+      },
+      {
+        "question": "มีผู้เข้าร่วมแข่งขันถูกคัดออกสัปดาห์ละ 2 คนเป็นหญิง 1 คนและชาย 1 คนในทุกสัปดาห์จากกี่คน ?",
+        "gold_title": "โซยูทิงก์ยูแคนดานซ์ ฤดูกาลที่ 5",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_82b41e9bf101__c000",
+            "title": "โซยูทิงก์ยูแคนดานซ์ ฤดูกาลที่ 5",
+            "score": 226.046931
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_f8d7eedea971__c000",
+            "title": "อเมริกาส์เน็กซต์ท็อปโมเดล ฤดูกาลที่ 21 (หนุ่มหล่อ & สาวสวย2) เป็นฤดูกาลที่ 21 ของอเมริกาส์เน็กซต์ท็อปโมเดล โดยในฤดูกาลนี้ จะเป็นครั้งที่สองในประวัติศาสตร์รายการ ทีมีผู้เข้าแข่งขัน",
+            "score": 103.340781
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f50d155d641b__c000",
+            "title": "Wiki Loves Monuments",
+            "score": 75.083486
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_15129ced9b99__c002",
+            "title": "เกมส์คนอึด",
+            "score": 0.565031
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_15129ced9b99__c000",
+            "title": "เกมส์คนอึด",
+            "score": 0.539834
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f4115cadf714__c000",
+            "title": "พรอดิวซ์ 101 (ฤดูกาล 2)",
+            "score": 0.504839
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_15129ced9b99__c002",
+            "title": "เกมส์คนอึด",
+            "score": 0.030679
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_82b41e9bf101__c000",
+            "title": "โซยูทิงก์ยูแคนดานซ์ ฤดูกาลที่ 5",
+            "score": 0.028893
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_a543bdfa6943__c000",
+            "title": "เฟลิซ เฮอร์ริก",
+            "score": 0.02411
+          }
+        ]
+      },
+      {
+        "question": "ทางเคเบิลทีวีอะไร",
+        "gold_title": "เดอะวอล์กกิงเดด",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_366dbcbd2e11__c002",
+            "title": "เดอะวอล์กกิงเดด",
+            "score": 80.973157
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_366dbcbd2e11__c001",
+            "title": "เดอะวอล์กกิงเดด",
+            "score": 46.678725
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_63c76cd9ef84__c002",
+            "title": "Breaking Bad",
+            "score": 44.338472
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_e2bbc9c3c657__c000",
+            "title": "ซิตคอม เป็นต่อ",
+            "score": 0.539207
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_5db2fa1de020__c000",
+            "title": "บริษัทแพร่สัญญาณอเมริกัน",
+            "score": 0.515265
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_b12affa5856c__c000",
+            "title": "เฟียร์เดอะวอล์กกิงเดด",
+            "score": 0.511857
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_366dbcbd2e11__c002",
+            "title": "เดอะวอล์กกิงเดด",
+            "score": 0.031778
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_63c76cd9ef84__c002",
+            "title": "Breaking Bad",
+            "score": 0.030798
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f93a4b056f7f__c001",
+            "title": "เบย์เบลด (อนิเมะ)",
+            "score": 0.030536
+          }
+        ]
+      },
+      {
+        "question": "ซีซันที่สองฉายในวันที่้เท่าไร",
+        "gold_title": "เดอะวอล์กกิงเดด",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_bddf8a82a90b__c000",
+            "title": "เดอะเฟซเมนไทยแลนด์ ซีซัน 2",
+            "score": 55.169128
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_366dbcbd2e11__c001",
+            "title": "เดอะวอล์กกิงเดด",
+            "score": 38.076072
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_98c100be4e1d__c000",
+            "title": "เทวดาท่าจะเท่ง",
+            "score": 35.923265
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_f52cb67714ee__c000",
+            "title": "ฅนเหล็ก 2029 ภาค 2",
+            "score": 0.631914
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_bddf8a82a90b__c000",
+            "title": "เดอะเฟซเมนไทยแลนด์ ซีซัน 2",
+            "score": 0.587462
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_9081654b27bb__c000",
+            "title": "ผู้ชาย 2 อดีต",
+            "score": 0.553447
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_bddf8a82a90b__c000",
+            "title": "เดอะเฟซเมนไทยแลนด์ ซีซัน 2",
+            "score": 0.032522
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_366dbcbd2e11__c001",
+            "title": "เดอะวอล์กกิงเดด",
+            "score": 0.031054
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_b12affa5856c__c000",
+            "title": "เฟียร์เดอะวอล์กกิงเดด",
+            "score": 0.03101
+          }
+        ]
+      }
+    ],
+    "rrf_only_win": [
+      {
+        "question": "นักร้องใหม่ชื่อว่าอะไร",
+        "gold_title": "นักร้องนำโต วงซิลิฟูลส์ ลาออกจากวง",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_60ff34ce856e__c000",
+            "title": "นักร้องนำโต วงซิลิฟูลส์ ลาออกจากวง",
+            "score": 51.943037
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_aed41b2ff342__c000",
+            "title": "ร็อกไรเดอร์ มีเรคคอร์ดส และเปิดตัวนักร้องใหม่",
+            "score": 48.161425
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_aed41b2ff342__c003",
+            "title": "ร็อกไรเดอร์ มีเรคคอร์ดส และเปิดตัวนักร้องใหม่",
+            "score": 42.064671
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_aed41b2ff342__c003",
+            "title": "ร็อกไรเดอร์ มีเรคคอร์ดส และเปิดตัวนักร้องใหม่",
+            "score": 0.606441
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_0b873a18283e__c000",
+            "title": "ซีตี นูร์ฮาลีซา",
+            "score": 0.574378
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_0ab038181de6__c000",
+            "title": "ช็อน จิน",
+            "score": 0.570077
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_aed41b2ff342__c003",
+            "title": "ร็อกไรเดอร์ มีเรคคอร์ดส และเปิดตัวนักร้องใหม่",
+            "score": 0.032266
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_aed41b2ff342__c001",
+            "title": "ร็อกไรเดอร์ มีเรคคอร์ดส และเปิดตัวนักร้องใหม่",
+            "score": 0.030777
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_60ff34ce856e__c001",
+            "title": "นักร้องนำโต วงซิลิฟูลส์ ลาออกจากวง",
+            "score": 0.030769
+          }
+        ]
+      },
+      {
+        "question": "Brandon Boyd ทำหน้าที่อะไร",
+        "gold_title": "อินคิวบัส (วงดนตรี)",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_767283031033__c000",
+            "title": "เลขที่อยู่ไอพี",
+            "score": 37.763945
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_6c4a04259a36__c000",
+            "title": "ปิติพงษ์ กุลดิลก",
+            "score": 33.792803
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_a4e02a27745f__c000",
+            "title": "มิตช์ แมคคอนเนลล์",
+            "score": 32.306864
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_f262ab037525__c000",
+            "title": "ร็อบ ชไนเดอร์",
+            "score": 0.423756
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_366dbcbd2e11__c000",
+            "title": "เดอะวอล์กกิงเดด",
+            "score": 0.417496
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_870c7e213e2d__c000",
+            "title": "เชน วอร์ด",
+            "score": 0.416046
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_23a2b3c62d07__c000",
+            "title": "อินคิวบัส (วงดนตรี)",
+            "score": 0.025603
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_767283031033__c000",
+            "title": "เลขที่อยู่ไอพี",
+            "score": 0.016393
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f262ab037525__c000",
+            "title": "ร็อบ ชไนเดอร์",
+            "score": 0.016393
+          }
+        ]
+      },
+      {
+        "question": "ถือกำเนิดที่ใด",
+        "gold_title": "จิตตคหบดี",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_29a56ad6cd9b__c000",
+            "title": "มนุษย์",
+            "score": 34.919192
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_6f67a2d56b7e__c000",
+            "title": "ดาวตะกร้า",
+            "score": 34.121501
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_b87ca356ec32__c000",
+            "title": "เพลงเพื่อชีวิต",
+            "score": 28.437685
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_0afff81b0459__c000",
+            "title": "ลุมพินีวัน",
+            "score": 0.522186
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_179ea846d204__c000",
+            "title": "ธงไชย แมคอินไตย์",
+            "score": 0.48508
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_e01486c35dcf__c000",
+            "title": "กิมย้ง",
+            "score": 0.481437
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_ad52d7657160__c000",
+            "title": "จิตตคหบดี",
+            "score": 0.03009
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_29a56ad6cd9b__c000",
+            "title": "มนุษย์",
+            "score": 0.029727
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_0afff81b0459__c000",
+            "title": "ลุมพินีวัน",
+            "score": 0.016393
+          }
+        ]
+      },
+      {
+        "question": "มีขนาดของสินค้าอยู่เท่าไร",
+        "gold_title": "yellow wood",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_d00b202b917f__c000",
+            "title": "Glass (TYK Glass)",
+            "score": 83.32582
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_a451bae8bab1__c000",
+            "title": "กระจก Washi Asarakusui Red",
+            "score": 61.374135
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_cce077ca4957__c000",
+            "title": "กระจกนิรภัยเทมเปอร์",
+            "score": 50.756976
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_324fa98e092e__c000",
+            "title": "ไอแพด",
+            "score": 0.549744
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_3d543b8c0499__c000",
+            "title": "The Net",
+            "score": 0.546391
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_0721156a93f0__c010",
+            "title": "ยีสต์",
+            "score": 0.545618
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_3d543b8c0499__c000",
+            "title": "The Net",
+            "score": 0.030415
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_98090c28b5b7__c000",
+            "title": "yellow wood",
+            "score": 0.029412
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_08de6bfdc402__c000",
+            "title": "Brown nest",
+            "score": 0.028624
+          }
+        ]
+      },
+      {
+        "question": "ประพันธ์โดยใคร",
+        "gold_title": "เดอะลอร์ดออฟเดอะริงส์",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_2e87db827ed8__c000",
+            "title": "ประพันธ์ ธูปะเตมีย์",
+            "score": 37.807571
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_da99ece8061a__c001",
+            "title": "ต้นยี่เข่ง",
+            "score": 36.60736
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_6e1a050ba131__c000",
+            "title": "เอลเดอร์ธิง",
+            "score": 34.838921
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_8e0c1a484182__c000",
+            "title": "พระอภัยมณี",
+            "score": 0.57101
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_122cd6415b63__c000",
+            "title": "ลุกวอตยูเมดมีดู",
+            "score": 0.533995
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_d508c4ae265c__c000",
+            "title": "เลมีเซราบล์ (ละครเพลง)",
+            "score": 0.529865
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_8e0c1a484182__c000",
+            "title": "พระอภัยมณี",
+            "score": 0.030679
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_e3f298885735__c000",
+            "title": "ตำนานแห่งซิลมาริล",
+            "score": 0.029857
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_58be59390391__c000",
+            "title": "เดอะลอร์ดออฟเดอะริงส์",
+            "score": 0.028125
+          }
+        ]
+      }
+    ],
+    "all_miss": [
+      {
+        "question": "สร้างโดยใคร",
+        "gold_title": "เดอะวอล์กกิงเดด",
+        "gold_answer": "แฟรงก์ ดาราบอนต์",
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_af1e8885c7b4__c000",
+            "title": "คิงคอง",
+            "score": 0.031545
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_f544b4a6f225__c000",
+            "title": "ซีรีย์ แผนลับแหกคุกนรก",
+            "score": 0.027799
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_3a0ae4575af5__c001",
+            "title": "วัดเศวตฉัตรวรวิหาร",
+            "score": 0.02758
+          }
+        ]
+      },
+      {
+        "question": "นักแสดงนำคือใคร",
+        "gold_title": "เดอะวอล์กกิงเดด",
+        "gold_answer": "แอนดรูว์ ลินคอล์น",
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_aa251aef39c2__c004",
+            "title": "ผีชีวะ 3 สงครามสูญพันธุ์ไวรัส",
+            "score": 0.029211
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_9d33d81e9b2d__c000",
+            "title": "โดโรธี แดนดริดจ์",
+            "score": 0.028739
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_befe4d34068c__c000",
+            "title": "เคต วินสเล็ต",
+            "score": 0.027921
+          }
+        ]
+      },
+      {
+        "question": "มีจำนวนผู้ชมเท่าไร",
+        "gold_title": "เดอะวอล์กกิงเดด",
+        "gold_answer": "16.1 ล้าน",
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_872c52445430__c000",
+            "title": "อีสปอร์ต",
+            "score": 0.03125
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_78249ee89b4b__c000",
+            "title": "ความลำเอียงทางเพศบนวิกิพีเดีย",
+            "score": 0.029206
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_63c76cd9ef84__c002",
+            "title": "Breaking Bad",
+            "score": 0.027894
+          }
+        ]
+      },
+      {
+        "question": "การเปิดอัมบั้มครั้งแรกของวง เปิดขึ้นในงานของใคร",
+        "gold_title": "ประวัติวงดนตรีสวีตมัลเล็ต",
+        "gold_answer": "งาน Retrospect The First Concert",
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_1bcadea94770__c000",
+            "title": "เดอะเฟิสต์อัลบั้ม",
+            "score": 0.031545
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_18903711972a__c001",
+            "title": "คนกับควาย",
+            "score": 0.030835
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_32e65dc4bd53__c001",
+            "title": "คนกับควาย",
+            "score": 0.030366
+          }
+        ]
+      },
+      {
+        "question": "ชื่อวิทยาศาสตร์ คือ ?",
+        "gold_title": "ปลาฉลามหางยาวหน้าหนู",
+        "gold_answer": "Alopias superciliosus",
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_65a8f6d26013__c000",
+            "title": "ปลาเทพา",
+            "score": 0.02885
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_f955c500dcdf__c000",
+            "title": "ฟักทอง",
+            "score": 0.027584
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_29a56ad6cd9b__c000",
+            "title": "มนุษย์",
+            "score": 0.016393
+          }
+        ]
+      }
+    ]
+  }
+}

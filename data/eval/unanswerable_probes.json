@@ -1,0 +1,152 @@
+[
+  {
+    "probe_id": "unans_01",
+    "category": "post_cutoff",
+    "question": "ใครได้รับเลือกตั้งเป็นนายกรัฐมนตรีคนที่ 31 ของประเทศไทยในปี พ.ศ. 2567",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_02",
+    "category": "post_cutoff",
+    "question": "ผลการแข่งขันฟุตบอลโลก 2022 รอบชิงชนะเลิศทีมใดเป็นผู้ชนะ",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_03",
+    "category": "post_cutoff",
+    "question": "บริษัท OpenAI เปิดตัวโมเดล ChatGPT อย่างเป็นทางการในเดือนใดของปี 2022",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_04",
+    "category": "post_cutoff",
+    "question": "โอลิมปิกฤดูร้อน 2024 จัดขึ้นที่เมืองใดและประเทศใด",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_05",
+    "category": "post_cutoff",
+    "question": "ภาพยนตร์เรื่อง สัปเหร่อ ออกฉายในปี พ.ศ. 2566 ทำรายได้ประมาณเท่าไร",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_06",
+    "category": "post_cutoff",
+    "question": "รถไฟฟ้าสายสีเหลืองในกรุงเทพมหานครเปิดให้บริการเชิงพาณิชย์เต็มรูปแบบปีใด",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_07",
+    "category": "post_cutoff",
+    "question": "พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล PDPA ของไทยมีผลบังคับใช้ทั้งฉบับเมื่อวันที่เท่าไร",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_08",
+    "category": "post_cutoff",
+    "question": "ทีมชาติไทยคว้าแชมป์ฟุตบอลชิงแชมป์อาเซียน 2022 ด้วยการชนะทีมใดในรอบชิง",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_09",
+    "category": "out_of_corpus",
+    "question": "ความเร็วแสงในสุญญากาศมีค่าที่กำหนดเป็นทางการกี่เมตรต่อวินาที",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_10",
+    "category": "out_of_corpus",
+    "question": "จุดเดือดมาตรฐานของเอทานอลในหน่วยองศาเซลเซียสคือเท่าไร",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_11",
+    "category": "out_of_corpus",
+    "question": "เมืองหลวงของประเทศออสเตรเลียคือเมืองใด",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_12",
+    "category": "out_of_corpus",
+    "question": "ผู้คิดค้นภาษาโปรแกรม Python คือใคร",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_13",
+    "category": "out_of_corpus",
+    "question": "ร่องลึกก้นสมุทรมาเรียนามีความลึกสูงสุดประมาณกี่เมตร",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_14",
+    "category": "out_of_corpus",
+    "question": "อัลกอริทึมของชอร์ (Shor's algorithm) ถูกคิดค้นขึ้นในปีใด",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_15",
+    "category": "out_of_corpus",
+    "question": "ภาษาโปรแกรม Rust เปิดตัวเวอร์ชัน 1.0 อย่างเป็นทางการในปีใด",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_16",
+    "category": "out_of_corpus",
+    "question": "ทะเลสาบไบคาลตั้งอยู่ในประเทศใดและมีความลึกสูงสุดกี่เมตร",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_17",
+    "category": "entity_trap",
+    "question": "คลีโอพัตราที่ 7 มีบุตรกี่คนและชื่ออะไรบ้างทั้งหมด",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_18",
+    "category": "entity_trap",
+    "question": "ความสูงและน้ำหนักของ พัทธ์ธีรา ศรุติพงศ์โภคิน ในข้อมูลทะเบียนราษฎรคือเท่าไร",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_19",
+    "category": "entity_trap",
+    "question": "หมายเลขโทรศัพท์ติดต่อสำนักงานใหญ่ของรายการ โซยูทิงก์ยูแคนดานซ์ คือหมายเลขใด",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_20",
+    "category": "entity_trap",
+    "question": "งบประมาณก่อสร้างทั้งหมดของ มหาวิทยาลัยขอนแก่น ในปี พ.ศ. 2568 คือกี่บาท",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_21",
+    "category": "out_of_corpus",
+    "question": "เกาะซาคาลินตั้งอยู่ในมหาสมุทรใดและอยู่ภายใต้การปกครองของประเทศใด",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_22",
+    "category": "out_of_corpus",
+    "question": "สกุลเงินประจำชาติของประเทศสวิตเซอร์แลนด์คืออะไร",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_23",
+    "category": "out_of_corpus",
+    "question": "ใครเป็นผู้ประพันธ์เพลงชาติไทยทำนองปัจจุบัน",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_24",
+    "category": "out_of_corpus",
+    "question": "ธาตุซีเซียม (Cesium) มีเลขอะตอมเท่าใด",
+    "expected_abstain": true
+  },
+  {
+    "probe_id": "unans_25",
+    "category": "out_of_corpus",
+    "question": "อุโมงค์เซกังในประเทศญี่ปุ่นเชื่อมระหว่างเกาะใดกับเกาะใด",
+    "expected_abstain": true
+  }
+]

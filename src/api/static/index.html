@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thai Wikipedia RAG — ค้นหาและถาม-ตอบวิกิพีเดียภาษาไทย</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-mark">W</div>
+        <div>
+          <h1>Thai Wikipedia RAG</h1>
+          <p class="subtitle">Hybrid Retrieval (Lexical BM25 + Qdrant bge-m3 + RRF) &amp; Grounded LangGraph QA</p>
+        </div>
+      </div>
+      <div class="health-pill" id="health-pill">กำลังตรวจสอบดัชนี...</div>
+    </header>
+
+    <div class="scope-banner" id="scope-banner">
+      <strong>ขอบเขตข้อมูล v1:</strong> ค้นหาจากชุดย่อหน้าวิกิพีเดียภาษาไทย <strong>1,904 บทความ</strong> (iApp Thai Wikipedia QA) — คำตอบจะอ้างอิงเฉพาะย่อหน้าที่ดึงได้และปฏิเสธอัตโนมัติเมื่อไม่พบหลักฐานเพียงพอ
+    </div>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="search-tab" type="button">Search &amp; RAG</button>
+      <button class="tab-btn" data-tab="compare-tab" type="button">Compare Mode (3-Way)</button>
+    </nav>
+
+    <!-- TAB 1: SEARCH & RAG -->
+    <section id="search-tab" class="tab-panel active">
+      <form id="search-form" class="search-box">
+        <input
+          id="query-input"
+          type="text"
+          placeholder="พิมพ์คำถามภาษาไทย เช่น บิดาของคลีโอพัตราเป็นใคร..."
+          autocomplete="off"
+          required
+        />
+        <button id="submit-btn" type="submit">ค้นหา &amp; ตอบ</button>
+      </form>
+
+      <div class="controls-row">
+        <div class="control-group">
+          <span class="control-label">โหมดค้นหา:</span>
+          <div class="segmented" id="mode-selector">
+            <button type="button" data-mode="hybrid" class="seg-btn active">Hybrid RRF</button>
+            <button type="button" data-mode="dense" class="seg-btn">Qdrant Dense</button>
+            <button type="button" data-mode="lexical" class="seg-btn">Lexical BM25</button>
+          </div>
+        </div>
+        <div class="control-group">
+          <span class="control-label">รูปแบบผลลัพธ์:</span>
+          <div class="segmented" id="workflow-selector">
+            <button type="button" data-workflow="rag" class="seg-btn active">RAG Answer (LangGraph)</button>
+            <button type="button" data-workflow="search" class="seg-btn">Search Only (เร็ว)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="samples-row">
+        <span class="samples-label">ลองถาม:</span>
+        <button type="button" class="chip" data-q="บิดาของคลีโอพัตราเป็นใคร">บิดาของคลีโอพัตราเป็นใคร</button>
+        <button type="button" class="chip" data-q="คลีโอพัตราในภาษากรีกแปลว่าอะไร">คลีโอพัตราในภาษากรีกแปลว่าอะไร</button>
+        <button type="button" class="chip" data-q="พัทธ์ธีรา ศรุติพงศ์โภคิน เกิดวันที่เท่าไร">พัทธ์ธีรา ศรุติพงศ์โภคิน เกิดวันที่เท่าไร</button>
+        <button type="button" class="chip chip-warn" data-q="ใครได้รับเลือกตั้งเป็นนายกรัฐมนตรีคนที่ 31 ของประเทศไทยในปี พ.ศ. 2567">ทดสอบปฏิเสธ: นายกฯ คนที่ 31 (นอกขอบเขต)</button>
+      </div>
+
+      <div id="search-status" class="status-line hidden"></div>
+
+      <div id="answer-card" class="answer-card hidden">
+        <div class="answer-header">
+          <span id="answer-badge" class="badge badge-ok">Grounded Answer</span>
+          <span id="answer-meta" class="meta-text"></span>
+        </div>
+        <div id="answer-body" class="answer-body"></div>
+        <div id="citation-pills" class="citation-pills"></div>
+        <details id="trace-details" class="trace-details">
+          <summary>ดู LangGraph Execution Trace</summary>
+          <ul id="trace-list" class="trace-list"></ul>
+        </details>
+      </div>
+
+      <div id="evidence-section" class="evidence-section hidden">
+        <h2 class="section-title">ย่อหน้าหลักฐานและแหล่งที่มา</h2>
+        <div id="evidence-list" class="evidence-list"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: COMPARE MODE -->
+    <section id="compare-tab" class="tab-panel">
+      <form id="compare-form" class="search-box">
+        <input
+          id="compare-input"
+          type="text"
+          placeholder="พิมพ์คำถามเพื่อเทียบผล Top-3 ของ Lexical vs Qdrant Dense vs Hybrid RRF..."
+          autocomplete="off"
+          required
+        />
+        <button id="compare-btn" type="submit">เปรียบเทียบ 3 วิธี</button>
+      </form>
+
+      <div class="samples-row">
+        <span class="samples-label">ตัวอย่างเปรียบเทียบ:</span>
+        <button type="button" class="chip compare-chip" data-q="บิดาของคลีโอพัตราเป็นใคร">บิดาของคลีโอพัตราเป็นใคร</button>
+        <button type="button" class="chip compare-chip" data-q="โซยูทิงก์ยูแคนดานซ์ เป็นรายการเรียลลิตี้โชว์ของประเทศใด ?">โซยูทิงก์ยูแคนดานซ์ ประเทศใด</button>
+      </div>
+
+      <div id="compare-status" class="status-line hidden"></div>
+
+      <div id="compare-grid" class="compare-grid hidden">
+        <div class="compare-col">
+          <div class="col-head">
+            <h3>Lexical BM25</h3>
+            <span id="lat-lexical" class="lat-badge"></span>
+          </div>
+          <div id="col-lexical" class="col-body"></div>
+        </div>
+        <div class="compare-col">
+          <div class="col-head">
+            <h3>Qdrant Dense (bge-m3)</h3>
+            <span id="lat-dense" class="lat-badge"></span>
+          </div>
+          <div id="col-dense" class="col-body"></div>
+        </div>
+        <div class="compare-col col-highlight">
+          <div class="col-head">
+            <h3>Hybrid RRF (k=60)</h3>
+            <span id="lat-hybrid" class="lat-badge"></span>
+          </div>
+          <div id="col-hybrid" class="col-body"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

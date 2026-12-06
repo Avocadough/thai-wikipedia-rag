@@ -1,0 +1,881 @@
+{
+  "split": "test",
+  "embedding_model": "bge-m3",
+  "chunk_size": 800,
+  "chunk_overlap": 160,
+  "rrf_k": 60,
+  "summary": {
+    "lexical": {
+      "total": 759,
+      "gold_evidence_hit_at_3": 0.9618,
+      "gold_evidence_hit_at_1": 0.8669,
+      "gold_evidence_hit_at_5": 0.9736,
+      "passage_hit_at_3": 0.9697,
+      "mrr_at_5": 0.9152,
+      "latency_p50_ms": 4.54,
+      "latency_p95_ms": 12.45,
+      "latency_mean_ms": 5.6
+    },
+    "dense": {
+      "total": 759,
+      "gold_evidence_hit_at_3": 0.9473,
+      "gold_evidence_hit_at_1": 0.8959,
+      "gold_evidence_hit_at_5": 0.9578,
+      "passage_hit_at_3": 0.9526,
+      "mrr_at_5": 0.923,
+      "latency_p50_ms": 179.44,
+      "latency_p95_ms": 241.23,
+      "latency_mean_ms": 182.8
+    },
+    "hybrid": {
+      "total": 759,
+      "gold_evidence_hit_at_3": 0.9684,
+      "gold_evidence_hit_at_1": 0.9051,
+      "gold_evidence_hit_at_5": 0.9776,
+      "passage_hit_at_3": 0.9697,
+      "mrr_at_5": 0.9371,
+      "latency_p50_ms": 186.29,
+      "latency_p95_ms": 243.52,
+      "latency_mean_ms": 188.55
+    }
+  },
+  "paired_examples": {
+    "lexical_miss_dense_win": [
+      {
+        "question": "ระหว่างทางผ่านมหาวิทยาลัยอะไร",
+        "gold_title": "ถนนพญาไท",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_8f09e3d6d844__c000",
+            "title": "มหาวิทยาลัยวาเซดะ",
+            "score": 69.23741
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_774335c481f4__c000",
+            "title": "มหาวิทยาลัยนานาชาติแห่งญี่ปุ่น",
+            "score": 65.046272
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_38a2b46a20d5__c000",
+            "title": "มหาวิทยาลัยอิลลินอยส์ ชิคาโก",
+            "score": 63.4826
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_44eb004304f2__c001",
+            "title": "ส่งสุข ภัคเกษม",
+            "score": 0.526485
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_102804f7095c__c000",
+            "title": "ถนนพญาไท",
+            "score": 0.515901
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_251bd0b77fea__c000",
+            "title": "ถนนลำพูนไชย",
+            "score": 0.511883
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_774335c481f4__c000",
+            "title": "มหาวิทยาลัยนานาชาติแห่งญี่ปุ่น",
+            "score": 0.030214
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_ea0baa16d58c__c000",
+            "title": "มหาวิทยาลัยซินซินแนติ",
+            "score": 0.029514
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f5c4a5fb166c__c002",
+            "title": "วันสันติภาพไทย",
+            "score": 0.028958
+          }
+        ]
+      },
+      {
+        "question": "โทน บทประพันธ์โดยใคร",
+        "gold_title": "โทน (ละครโทรทัศน์)",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_92235a8cf656__c000",
+            "title": "รหัสทรชน",
+            "score": 50.279914
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_8b76c5aa2eec__c000",
+            "title": "คมพยาบาท",
+            "score": 43.766973
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_9235ba001e85__c000",
+            "title": "ผู้ดีอีสาน",
+            "score": 43.531934
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_72d4676883b3__c000",
+            "title": "โทน (ละครโทรทัศน์)",
+            "score": 0.638999
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_41a9f582228a__c000",
+            "title": "จักรธร ขจรไชยกูล",
+            "score": 0.507691
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_8e0c1a484182__c000",
+            "title": "พระอภัยมณี",
+            "score": 0.459276
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_72d4676883b3__c000",
+            "title": "โทน (ละครโทรทัศน์)",
+            "score": 0.030679
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_3a33efd68451__c000",
+            "title": "น้ำตาลไหม้",
+            "score": 0.027584
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_92235a8cf656__c000",
+            "title": "รหัสทรชน",
+            "score": 0.016393
+          }
+        ]
+      },
+      {
+        "question": "คลาวด์ สไตรฟ์ ประวัติเป็นอย่างไร",
+        "gold_title": "คลาวด์ สไตรฟ์",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_f57fde4e585d__c001",
+            "title": "คลาวด์ สไตรฟ์",
+            "score": 114.95674
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_f57fde4e585d__c000",
+            "title": "คลาวด์ สไตรฟ์",
+            "score": 102.692599
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f57fde4e585d__c003",
+            "title": "คลาวด์ สไตรฟ์",
+            "score": 75.750557
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_f57fde4e585d__c001",
+            "title": "คลาวด์ สไตรฟ์",
+            "score": 0.863056
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_f57fde4e585d__c002",
+            "title": "คลาวด์ สไตรฟ์",
+            "score": 0.533011
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f57fde4e585d__c000",
+            "title": "คลาวด์ สไตรฟ์",
+            "score": 0.50776
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_f57fde4e585d__c001",
+            "title": "คลาวด์ สไตรฟ์",
+            "score": 0.032787
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_f57fde4e585d__c000",
+            "title": "คลาวด์ สไตรฟ์",
+            "score": 0.032002
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f57fde4e585d__c002",
+            "title": "คลาวด์ สไตรฟ์",
+            "score": 0.031754
+          }
+        ]
+      },
+      {
+        "question": "นาส ทำอาชีพอะไร",
+        "gold_title": "นาส",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_98ec9c551565__c000",
+            "title": "จิ๊กซอว์ (นักมวยปล้ำ)",
+            "score": 33.163778
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_39f4644feee5__c002",
+            "title": "การดำรงตำแหน่งนายกรัฐมนตรีของอภิสิทธิ์ เวชชาชีวะ",
+            "score": 29.498583
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_c8dd5ad8358d__c000",
+            "title": "ซัมเมอร์สแลม (2008)",
+            "score": 27.964028
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_a7ea76c13a5c__c000",
+            "title": "นาส",
+            "score": 0.597898
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_a7ea76c13a5c__c002",
+            "title": "นาส",
+            "score": 0.513698
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_a7ea76c13a5c__c001",
+            "title": "นาส",
+            "score": 0.511356
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_39f4644feee5__c002",
+            "title": "การดำรงตำแหน่งนายกรัฐมนตรีของอภิสิทธิ์ เวชชาชีวะ",
+            "score": 0.031054
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_deffe955486e__c000",
+            "title": "เจสส์ แม็กแมน",
+            "score": 0.028139
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_98ec9c551565__c000",
+            "title": "จิ๊กซอว์ (นักมวยปล้ำ)",
+            "score": 0.016393
+          }
+        ]
+      },
+      {
+        "question": "นาส ออกอัมบั้มที่สองปีอะไร",
+        "gold_title": "นาส",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_d5339d1dd8d6__c000",
+            "title": "อัมบั้ม คิงไซส์",
+            "score": 58.728929
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_14b664a31690__c000",
+            "title": "อัมบั้ม จุยซี วงซิลิฟูลส์",
+            "score": 53.138464
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_dca41fabb6b7__c000",
+            "title": "โบโนโบ (นักดนตรี)",
+            "score": 45.508767
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_a7ea76c13a5c__c002",
+            "title": "นาส",
+            "score": 0.561202
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_a7ea76c13a5c__c001",
+            "title": "นาส",
+            "score": 0.528181
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_a7ea76c13a5c__c000",
+            "title": "นาส",
+            "score": 0.524642
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_a7ea76c13a5c__c001",
+            "title": "นาส",
+            "score": 0.031754
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_a7ea76c13a5c__c002",
+            "title": "นาส",
+            "score": 0.030478
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_a7ea76c13a5c__c000",
+            "title": "นาส",
+            "score": 0.030159
+          }
+        ]
+      }
+    ],
+    "dense_miss_lexical_win": [
+      {
+        "question": "อาคารเรียนที่ชาวบ้านร่วมกันสร้างมีชื่อว่า",
+        "gold_title": "โรงเรียนบ้านสันโค้ง (เชียงรายจรูญราษฎร์)",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_bde654a5998e__c000",
+            "title": "โรงเรียนบ้านสันโค้ง (เชียงรายจรูญราษฎร์)",
+            "score": 91.821116
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_f308f8173b99__c002",
+            "title": "โรงเรียนบ้านกันทรารมย์",
+            "score": 82.698057
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_f308f8173b99__c003",
+            "title": "โรงเรียนบ้านกันทรารมย์",
+            "score": 72.855892
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_f308f8173b99__c002",
+            "title": "โรงเรียนบ้านกันทรารมย์",
+            "score": 0.559739
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_b5e3e5e28dd4__c001",
+            "title": "โรงเรียนบ้านโนนม่วง",
+            "score": 0.554583
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_bca5e77ae21d__c000",
+            "title": "โรงเรียนบ้านกกค้อกกโพธิ์",
+            "score": 0.538099
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_f308f8173b99__c002",
+            "title": "โรงเรียนบ้านกันทรารมย์",
+            "score": 0.032522
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_bde654a5998e__c000",
+            "title": "โรงเรียนบ้านสันโค้ง (เชียงรายจรูญราษฎร์)",
+            "score": 0.032018
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_b5e3e5e28dd4__c001",
+            "title": "โรงเรียนบ้านโนนม่วง",
+            "score": 0.031754
+          }
+        ]
+      },
+      {
+        "question": "โดยอัญเชิญยกองค์พระนอนขึ้นให้สูงจากลานเมื่อปีอะไร",
+        "gold_title": "วัดเศวตฉัตรวรวิหาร",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_3a0ae4575af5__c002",
+            "title": "วัดเศวตฉัตรวรวิหาร",
+            "score": 135.236224
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_486a3b0f601b__c001",
+            "title": "พระศรีสรรเพชญดาญาณ",
+            "score": 54.704704
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_26cdde65e3fc__c000",
+            "title": "เบริธ",
+            "score": 51.061255
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_43538a41c4f9__c001",
+            "title": "พระพุทธมณีรัตนปฏิมากร",
+            "score": 0.518368
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_489127abf1f5__c002",
+            "title": "วันมาฆบูชา",
+            "score": 0.50236
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_489127abf1f5__c001",
+            "title": "วันมาฆบูชา",
+            "score": 0.497162
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_43538a41c4f9__c001",
+            "title": "พระพุทธมณีรัตนปฏิมากร",
+            "score": 0.031545
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_891773e80fa9__c000",
+            "title": "พระพุทธมณีรัตนปฏิมากร",
+            "score": 0.03125
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_486a3b0f601b__c001",
+            "title": "พระศรีสรรเพชญดาญาณ",
+            "score": 0.030018
+          }
+        ]
+      },
+      {
+        "question": "ทรงอภิเษกสมรสกับผู้ใด",
+        "gold_title": "สมเด็จพระราชินีนาถฆัวนาแห่งกัสติยา",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_be5c2f5a001e__c000",
+            "title": "สมเด็จพระราชินีนาถฆัวนาแห่งกัสติยา",
+            "score": 89.922583
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_9fc4ef6ee4f1__c000",
+            "title": "อาร์ซิโนเอที่ 3",
+            "score": 68.524616
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_c3238530bdaf__c000",
+            "title": "เจ้าชายไอโมน ดยุกที่ 4 แห่งโอสตา",
+            "score": 64.829133
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_ba40454157e7__c001",
+            "title": "รามาวดี นาคฉัตรีย์",
+            "score": 0.505792
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_9fc4ef6ee4f1__c001",
+            "title": "อาร์ซิโนเอที่ 3",
+            "score": 0.480713
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_bcac687a6f3f__c000",
+            "title": "พระเจ้าบรมวงศ์เธอ พระองค์เจ้างอนรถ",
+            "score": 0.478387
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_9fc4ef6ee4f1__c001",
+            "title": "อาร์ซิโนเอที่ 3",
+            "score": 0.030622
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_9fc4ef6ee4f1__c000",
+            "title": "อาร์ซิโนเอที่ 3",
+            "score": 0.030415
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_0401b0828385__c002",
+            "title": "โรซาลาแห่งอิตาลี",
+            "score": 0.028665
+          }
+        ]
+      },
+      {
+        "question": "เจ้าชายฟิลิปแห่งออสเตรียเป็นพระราชโอรสของใคร",
+        "gold_title": "สมเด็จพระราชินีนาถฆัวนาแห่งกัสติยา",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_be5c2f5a001e__c000",
+            "title": "สมเด็จพระราชินีนาถฆัวนาแห่งกัสติยา",
+            "score": 148.596533
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_f0c1a2d8f5b7__c000",
+            "title": "เจ้าชายแอนดรูว์แห่งยูโกสลาเวีย",
+            "score": 111.671663
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_8ab3ec9e9e61__c001",
+            "title": "เจ้าชายฟิลิแบร์โต ดยุกแห่งเจนัว",
+            "score": 90.197738
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_da1888a9854d__c002",
+            "title": "คาโรลที่ 1 แห่งโรมาเนีย",
+            "score": 0.468751
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_e7e2f9dc0540__c000",
+            "title": "เจ้าชายอาดัลแบร์ทแห่งปรัสเซีย",
+            "score": 0.46337
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_8ab3ec9e9e61__c000",
+            "title": "เจ้าชายฟิลิแบร์โต ดยุกแห่งเจนัว",
+            "score": 0.448721
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_be5c2f5a001e__c000",
+            "title": "สมเด็จพระราชินีนาถฆัวนาแห่งกัสติยา",
+            "score": 0.031778
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_8ab3ec9e9e61__c001",
+            "title": "เจ้าชายฟิลิแบร์โต ดยุกแห่งเจนัว",
+            "score": 0.030798
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_8ab3ec9e9e61__c000",
+            "title": "เจ้าชายฟิลิแบร์โต ดยุกแห่งเจนัว",
+            "score": 0.030366
+          }
+        ]
+      },
+      {
+        "question": "ก่อตั้งในเมืองลิเวอร์พูลโดยนักร้องนำคือ ?",
+        "gold_title": "เอ็กโคแอนด์เดอะบันนีเมน",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_1ed92928e107__c000",
+            "title": "รายชื่อผู้จัดการทีมสโมสรฟุตบอลลิเวอร์พูล",
+            "score": 112.150466
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_7b2b07a62df2__c000",
+            "title": "เอ็กโคแอนด์เดอะบันนีเมน",
+            "score": 102.028822
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_17210eb8302a__c000",
+            "title": "สโมสรฟุตบอลลิเวอร์พูล",
+            "score": 101.780077
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_caea5e13d0b1__c000",
+            "title": "เดอะบีเทิลส์",
+            "score": 0.590926
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_17210eb8302a__c000",
+            "title": "สโมสรฟุตบอลลิเวอร์พูล",
+            "score": 0.56787
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_c933b493c6a1__c000",
+            "title": "เดอะไลต์นิงซีดส์",
+            "score": 0.540227
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_1ed92928e107__c000",
+            "title": "รายชื่อผู้จัดการทีมสโมสรฟุตบอลลิเวอร์พูล",
+            "score": 0.032018
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_17210eb8302a__c000",
+            "title": "สโมสรฟุตบอลลิเวอร์พูล",
+            "score": 0.032002
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_c933b493c6a1__c000",
+            "title": "เดอะไลต์นิงซีดส์",
+            "score": 0.031498
+          }
+        ]
+      }
+    ],
+    "rrf_only_win": [
+      {
+        "question": "ใครเป็นผู้ประพันธ์",
+        "gold_title": "นวนิยาย เชอร์ล็อก โฮมส์",
+        "lexical_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_c44dafedd880__c000",
+            "title": "อีเลียด",
+            "score": 38.831141
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_0b30c24aa442__c001",
+            "title": "เจ้าหงิญ",
+            "score": 33.819029
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_2e87db827ed8__c000",
+            "title": "ประพันธ์ ธูปะเตมีย์",
+            "score": 27.60274
+          }
+        ],
+        "dense_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_8e0c1a484182__c000",
+            "title": "พระอภัยมณี",
+            "score": 0.549439
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_58be59390391__c000",
+            "title": "เดอะลอร์ดออฟเดอะริงส์",
+            "score": 0.520916
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_122cd6415b63__c000",
+            "title": "ลุกวอตยูเมดมีดู",
+            "score": 0.515824
+          }
+        ],
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_c44dafedd880__c000",
+            "title": "อีเลียด",
+            "score": 0.031099
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_8e0c1a484182__c000",
+            "title": "พระอภัยมณี",
+            "score": 0.030886
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_c818da66d5ac__c000",
+            "title": "นวนิยาย เชอร์ล็อก โฮมส์",
+            "score": 0.029324
+          }
+        ]
+      }
+    ],
+    "all_miss": [
+      {
+        "question": "ก่อตั้งขึ้นเมื่อใด",
+        "gold_title": "โรงเรียนบ้านสันโค้ง (เชียงรายจรูญราษฎร์)",
+        "gold_answer": "วันที่ 7 กรกฎาคม พ.ศ. 2453",
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_f08a9f3d3fda__c000",
+            "title": "ราชสหพันธ์ฟุตบอลสเปน",
+            "score": 0.03101
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_01bdf69b4ff4__c000",
+            "title": "เอสิกส์",
+            "score": 0.028992
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_1e4fe6e26bd7__c000",
+            "title": "ธนาคารทิสโก้",
+            "score": 0.027984
+          }
+        ]
+      },
+      {
+        "question": "ปัจจุบันมีตำแหน่งอะไร",
+        "gold_title": "เกอร์รี เพย์ตัน",
+        "gold_answer": "เป็นผู้ฝึกสอนการรักษาประตูให้แก่สโมสรฟุตบอลอาร์เซนอล",
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_08357139eb76__c000",
+            "title": "พระสันตะปาปา",
+            "score": 0.030282
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_08357139eb76__c001",
+            "title": "พระสันตะปาปา",
+            "score": 0.028382
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_39f4644feee5__c002",
+            "title": "การดำรงตำแหน่งนายกรัฐมนตรีของอภิสิทธิ์ เวชชาชีวะ",
+            "score": 0.016393
+          }
+        ]
+      },
+      {
+        "question": "ผลงานที่โดดเด่นคือช่วงเวลาใด",
+        "gold_title": "เกอร์รี เพย์ตัน",
+        "gold_answer": "เมื่อครั้งที่อยู่ร่วมกับเบิร์นมัธและฟูลัม",
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_179ea846d204__c001",
+            "title": "ธงไชย แมคอินไตย์",
+            "score": 0.016393
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_ada27646dd00__c000",
+            "title": "วงดนตรี เรโทรสเปกต์",
+            "score": 0.016393
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_6023d43a2a74__c001",
+            "title": "ปาโอโล อุชเชลโล",
+            "score": 0.016129
+          }
+        ]
+      },
+      {
+        "question": "ขอทราบชื่อสินค้าหน่อย",
+        "gold_title": "Kristal Lite ",
+        "gold_answer": "Kristal Lite ",
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_30c73e475fc3__c000",
+            "title": "บอระเพ็ด",
+            "score": 0.016393
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_a451bae8bab1__c000",
+            "title": "กระจก Washi Asarakusui Red",
+            "score": 0.016393
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_3ea7feccc03a__c000",
+            "title": "กระจก Washi Haruki White",
+            "score": 0.016129
+          }
+        ]
+      },
+      {
+        "question": "ราคาเท่าไรหรอครับ",
+        "gold_title": "Kristal Lite ",
+        "gold_answer": "ไม่ทราบราคาสินค้า",
+        "hybrid_top3": [
+          {
+            "rank": 1,
+            "chunk_id": "pass_67a867c46ec9__c001",
+            "title": "ด็อกคิวเสต",
+            "score": 0.030886
+          },
+          {
+            "rank": 2,
+            "chunk_id": "pass_857a43074719__c001",
+            "title": "วัคซีนป้องกันโรคติดเชื้อนิวโมคอคคัส",
+            "score": 0.029206
+          },
+          {
+            "rank": 3,
+            "chunk_id": "pass_76c263cf3c89__c000",
+            "title": "กระจกลอนแก้ว",
+            "score": 0.028531
+          }
+        ]
+      }
+    ]
+  }
+}
