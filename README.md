@@ -53,6 +53,13 @@ ollama pull bge-m3
 .\.venv\Scripts\uvicorn.exe src.api.server:app --host 127.0.0.1 --port 8000
 ```
 
+## ตัวอย่างหน้าจอการใช้งาน (Web UI Screenshots)
+
+1. **Search & RAG (Grounded Answer + Citation Highlight + LangGraph Trace):**
+   ![Thai Wikipedia RAG Search & Answer](docs/screenshots/search-rag.png)
+2. **Compare Mode (3-Way Side-by-Side: Lexical BM25 vs Qdrant Dense vs Hybrid RRF):**
+   ![Thai Wikipedia RAG 3-Way Compare Mode](docs/screenshots/compare-mode.png)
+
 ### 4. รันชุดทดสอบและประเมินผล
 ```powershell
 .\.venv\Scripts\pytest.exe -v
